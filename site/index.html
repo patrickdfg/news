@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- 예비 전기과 학생을 위한 주간 전기 뉴스 화면입니다. -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="전력망, 재생에너지, 배터리, 전기 안전과 진로를 다루는 주간 뉴스.">
+  <meta name="theme-color" content="#142c27">
+  <title>전기과 뉴스룸</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./news.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./"><span aria-hidden="true">ϟ</span> 전기과 뉴스룸</a>
+      <nav aria-label="주 메뉴"><a href="#news">뉴스</a><a href="#terms">전기 용어</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <p class="eyebrow">예비 전기과 학생을 위한 뉴스</p>
+        <h1>이번 주,<br>전기 이야기</h1>
+        <p class="summary">발전소에서 전기차까지.<br>뉴스로 전기과에서 배울 내용을 미리 만나보세요.</p>
+        <a class="jump" href="#news">기사 보기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="diagram" aria-label="전기가 전달되는 순서. 발전, 송전, 배전.">
+        <div class="diagram-title">전기가 우리 집에 오기까지</div>
+        <div class="stations" aria-hidden="true">
+          <div class="station"><b>ϟ</b><span>발전</span></div>
+          <div class="station"><b>↗</b><span>송전</span></div>
+          <div class="station"><b>⌂</b><span>배전</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="news-section" aria-labelledby="news-heading">
+      <header class="section-head">
+        <div><h2 id="news-heading">전기 뉴스</h2><p id="updated">매주 월요일 아침에 새 기사를 모읍니다.</p></div>
+        <label for="period">기사 기간
+          <select id="period"><option value="recent">최근 7일</option><option value="all">전체 보관 기사</option></select>
+        </label>
+      </header>
+      <div class="filters" aria-label="기사 주제">
+        <button type="button" data-topic="all" aria-pressed="true">전체</button>
+        <button type="button" data-topic="grid" aria-pressed="false">전력망·설비</button>
+        <button type="button" data-topic="renewable" aria-pressed="false">재생에너지</button>
+        <button type="button" data-topic="battery" aria-pressed="false">배터리·충전</button>
+        <button type="button" data-topic="career" aria-pressed="false">진로·안전</button>
+      </div>
+      <p id="status" class="status" role="status">기사 목록을 불러오는 중입니다.</p>
+      <noscript><p>기사 목록을 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+      <ul id="articles" class="articles"></ul>
+      <button type="button" id="more" class="more" hidden>기사 더 보기</button>
+    </section>
+
+    <section id="terms" class="terms" aria-labelledby="terms-heading">
+      <h2 id="terms-heading">뉴스에 자주 나오는 전기 용어</h2>
+      <dl>
+        <div><dt>송전</dt><dd>발전소에서 만든 전기를 도시 근처의 변전소까지 멀리 보내는 일입니다.</dd></div>
+        <div><dt>배전</dt><dd>변전소에서 전압을 낮춘 전기를 집이나 학교, 가게 가까이까지 나누어 보내는 일입니다.</dd></div>
+        <div><dt>변압기</dt><dd>교류 전기의 전압을 높이거나 낮추는 장치입니다. 전기를 멀리 보낼 때는 전압을 높이고, 쓰는 곳 가까이에서는 낮춥니다.</dd></div>
+        <div><dt>재생에너지</dt><dd>햇빛이나 바람처럼 자연에서 다시 공급되는 에너지입니다.</dd></div>
+        <div><dt>ESS</dt><dd>에너지저장장치입니다. 전기가 남을 때 저장해 두었다가 필요할 때 꺼내 씁니다.</dd></div>
+        <div><dt>전기기능사</dt><dd>전기 설비의 설치와 관리에 필요한 기초 능력을 평가하는 국가기술자격입니다.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="wrap"><strong>전기과 뉴스룸</strong><p>기사 출처 · 전기신문 RSS, Google 뉴스 RSS</p></div></footer>
+</body>
+</html>
