@@ -1,8 +1,1373 @@
 {
-  "updated": "2026-11-26T18:30:34+09:00",
+  "updated": "2026-11-30T13:17:30+09:00",
   "feeds": 5,
   "totalFeeds": 5,
   "articles": [
+    {
+      "title": "JP모건 \"韓 배터리, 美 ESS 시장 기회…유럽은 규제 강화 관건\"",
+      "source": "KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iaDlZUUgwZGRsbVplOGpsa1dLX3Vvc3VCRmNMWDN3dHFBX09hdzJoeGFOR3lqOU05eWozdU80VlR1SWs0VjloUFNIZDNMLXVYRW5kLXpmbmNUVVlyTEthUjdTNDhWN1dIdXRTdjdsaDVvZw?oc=5",
+      "published": "2026-11-30T13:07:14+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "서부발전, ESS 3개 사업 우선협상대상자 선정",
+      "source": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xWVVmNi1BSnhEU3lBVEVJNVJJbDB5Z19RanhGNzlsQmJFRldhZ3JPZHNOYTFZT2pWeGRZOFdLY1VaVDgyY1FHZ1U5b1hNT2x1eUdKOGxzd0FXalFwcEJGcW92ekNzVHhpUVE?oc=5",
+      "published": "2026-11-30T12:52:27+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "펌프킨, 전기차 충전·ESS 국책과제 2건 추진…에너지 사업 확대",
+      "source": "아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53djNYNzhsalVkc2dqVVhvSThqNmRjcEhYMXRWRzRsTGF2RkFTT2hsS0ZIZ3pfMTBPNzVUM2VVU0hEdVVpOHFOMGpjdmF1RzJHT2hYMHJybWRoNHk2X3VkZFpsNnNaRVVneUg5RTB3?oc=5",
+      "published": "2026-11-30T12:40:36+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "SNE리서치 \"AI 데이터센터용 배터리 수요 2035년까지 12배 성장\"",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RWS1Da2RJV1VVcUVTT3pyMUU4UUE4ejdESWIzQksxOXk2VEY2V3Q3WER3WHJncGxYNmZhZGRBVjhVRXNXZXhHOHdrT1RVOW1lMGJrMUE4a09rVWFzSVUwU0JmVi1fVE1GYWt2ckhVLW4?oc=5",
+      "published": "2026-11-30T11:58:54+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "천안도시공사, 천안역지하도상가 전기안전관리 강화",
+      "source": "코리아투데이뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yUG5hdS1aRlFWZVdPSHhvUU15cVFWS2xtSGstMHdVV1BGUG10WmNJZDRtUkgwOVM0LUFZOXhtLXdta2lKZ1BN?oc=5",
+      "published": "2026-11-30T11:57:04+09:00",
+      "topic": "career"
+    },
+    {
+      "title": "SK에코플랜트, 효성중공업과 AI 데이터센터 전력계통 설계 협력",
+      "source": "데이터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wdHhnUnRCTFpFWkQ3MzBIYnNTVlBpZWtmRzgyODRJYnEwWlNZMDg2N2FvdDdTb2ItSFFqcHJUSjZMZUtncVZDWS1LN0w2Mlo2Mk1HMmgwX1hEbWFWOS13?oc=5",
+      "published": "2026-11-30T11:52:19+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "서부발전, 전남·전북·충남 대규모 ESS 사업 수주했다",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4T0drNjkxRUZiMnJYRUNkWEI3RV9pSkJDVVZYUkNNWlFsY09CMFZ6T29JVVE2djROSE5IeDRoTjZwTU0xMC1rbmNFUFR4Y2MyN01ac3JweHNDVmhMdlhsNkFzZ0pMdE10WUcyeHpLdk51UQ?oc=5",
+      "published": "2026-11-30T11:46:42+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "서부발전, 전남·전북·충남 대규모 ESS 사업 수주",
+      "source": "투데이에너지",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTVRFX0lHa3k2ZkRDQmEybXZSUU1aOEpyTnVwOHpqRGJaOEtuWVRoa09oZldfTU9yVkp5MGRjeVhkLU1SRWRIaWswakFkNW1qMU96MFYzU1pNMVI2WkVrRHVscWswSmVVMVNaUUpn?oc=5",
+      "published": "2026-11-30T11:39:13+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "서부발전, 육지 ESS 26% 따냈다…신안·무주·논산 ‘찜’",
+      "source": "전기신문",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375463",
+      "published": "2026-11-30T11:31:44+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "국립군산대, ‘신재생에너지 분야 기업 현장 견학 프로그램’ 운영",
+      "source": "전북투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3MHZwdHlNMFBZbE8xY1dvVGRPVGpyTzJjM3VLZFNTQkluZERWMHFNNWJ6UXEteFpiSkFBUG1rSTE2X0RIQ196Umk1TGZ4WmJUUVUwekVOX014eTFNNGJRMFdPZ2UyZw?oc=5",
+      "published": "2026-11-30T11:29:25+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "현대글로비스, 폐차 배터리·알루미늄 재활용 확대 추진",
+      "source": "철강금속신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kalhIQ3ZDejRRWUNqd1JpQTRTbWlYd190SmhMUlVtamtsZ1Fxei11LU11d2VQUFlGenlrVjRkdjMydmZmTkZ5QndSQTI1THM1OWFoTHBsdjVPQTgzMVYwS0dIUWxIOHdWaVE?oc=5",
+      "published": "2026-11-30T11:10:02+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[산경초대석] 정영춘 SNI 대표 “수서역 새 실링팬, 전력망 난제 풀 최소비용·최대효율 해법”",
+      "source": "산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERWRtV2QzeEhtdFN0NW1DbEp4Z3NJRnlqZUd1aERIVVYxTDBkNTRMUm93RWsyT2xsZVdINVRHTjRWTVZCTzNRZU9KUV9WMmVHZUY0M01nalRPeW4tZjA2cDV5aWdrOTQ?oc=5",
+      "published": "2026-11-30T11:08:49+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "전기차 배터리, 이동형 농기계로 재활용",
+      "source": "제주의소리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwM2trOUtDXzVSYm9FMzdpeS05LWgwX2J2WmlGSmtma1pOVllZWWROMkhBOFk5SmFaWm1NSXV2eTRUYjMzTDEwREgxam1ETERCdHRGWUlRbXJOQldzVkdHajlmN05wSGJYSmRN?oc=5",
+      "published": "2026-11-30T11:06:09+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "中에 쏠린 LFP 공급망…피노, 한국산 양극재로 美 ESS 시장 노린다",
+      "source": "딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HM0Z6Y2FTR3BSOGszUW5ZX0U1R0hlSEcyN2Q5MmttVUdQMk5ReTJUUm9MZ1JncUpvMWlGR0JLY0sxZzBMekRCVU53RWF6OFU?oc=5",
+      "published": "2026-11-30T11:03:04+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "국내 태양광 기업, 美 현지 실증 협력 모색하다",
+      "source": "에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uX3VWUS1pTjJhVlc1Uk5Wa09ob3hZODFlSWNiM1l0WURzYVlkeHpucV9iRWNqWllGazdPRi1nWFZCU3djTUVmSWxqdGtXUHltTmEzeVdabzdkSE9MUlozQzZFT0VwcDhxZ1ZmZ3VybGY4QQ?oc=5",
+      "published": "2026-11-30T11:02:45+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[기획] 태양광 점검부터 전력 판매까지…제주 에너지 산업에 AI 입힌다",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83UzNqT0FYaFJDZlhteXBQVS1ZU0RIZ0RXLUVEQnFPdG9GRVd1THlWZGVsemhSZUxhbktPS0FjOWFNb0lrSXNrZU9NVnJmUQ?oc=5",
+      "published": "2026-11-30T10:56:28+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "中 배터리 업계, 전고체 첫 무대로 '로봇' 낙점…상용화 시동",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUVdIYVBKb1kwN0lDMGQ0Y3EtU3JUVHFIUENocGs5SVJfWW51bEE5bjc2T0doa01HYkpsUDRkUGdnaTZ0REhQb3UyRm1qQQ?oc=5",
+      "published": "2026-11-30T10:37:12+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[ESG 신간] 전력망 패권부터 식량안보·해양쓰레기까지…산업과 지구를 잇는 세 가지 질문",
+      "source": "임팩트온",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5paWRIN1RWbmt0WHJGS00yLWRNUDJ3MkwtTWFRQ1UzdEQ3cjJEVUMtYjlVSmNEVjhZTVNPeVR4c1RVVmZrbUtaVV8zU0Q0X3NuaGdlRHhnMlJXblJUcVM5aU1DbGJhMjk2VEE?oc=5",
+      "published": "2026-11-30T10:37:01+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "한화 건설부문, 자립형 전력망으로 기후부장관상",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wRThWdW94SVBjRWUzNzVaRUlpdUx0bWUyanZvbkRQM2RqYzBEQk1QUGZsVFVOdVZfSGFxbUdXOWVVWEtXREpqS29zeDVTUTVPV1JFZGZoOHlYb1JsNDh0WUNNSDhVQ09LSk5Va2VGUkdkNlnSAXdBVV95cUxOdEpNQ1ViVk1XQnNsUzBGSXdtNkRDSlpZeDZXSmtqU25sUlJuaVhCVWRCeHFBbk1nU0NyZkRXOGVzWEN1VHFyb0tIZ1NjbTZaSkJPYTJBTzJDOXFyNXhLWDgxNE9fSjNWaDR3ZFcwUVpDa3NpMkQyMA?oc=5",
+      "published": "2026-11-30T10:14:51+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[배터리 안전노트 ⑦] 화재 전 배터리가 보내는 5가지 신호",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Zm9FUHJFUDc5Uk9pdF9XYkVmaHF2UndQMW5PNGJrS0VKS1Y1aGxoU1ltUTFSc1dhbmIxMUNFWExNZkJoZm42NXlFeGJJMlNHalU4TTdGdE1nMzdqZmNwdjBoeFJ3M2UtSFdVMThjZFVsQQ?oc=5",
+      "published": "2026-11-30T10:00:07+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "'ESS 본격 생산' 삼성SDI·스텔란티스 북미 합작사, HR역량 강화…최고인사책임자 임명",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRE5GVkdjaHRrQUZTelBCNlpTaFVJaGp2NjBsaVNpTzRaRWpBQnFKV3FPZldXZnNVcGU5V2pTbUFLOGs3dnVncFlLTDYyUzFsZHUycnRPWTcxTDdfZEZLT2lyOA?oc=5",
+      "published": "2026-11-30T09:58:14+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "“에기평, 미국과 재생에너지 R&D 활성화 방안 모색했다”",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2d3F4REdJRFgxeVRoRXdmejB3Ml8ycVdpWG9oU1ZkdkowMEFzQVRfa2prcm1MZXRrbVV4eFlKZVJDWEJMbGw1OUdaSk5reEZVNGV3VXFGeXdMYzFoQy02VmppWGl1QzJUUllLQ1Z2YmxIUQ?oc=5",
+      "published": "2026-11-30T09:48:51+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[법으로 푸는 태양광 이슈⑪] AI 데이터센터 특별법과 재생에너지의 새로운 수요처",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QT29HdEJXZHVQaVUyWGlVejVYTk0yTUhiRzA5VzZJMTlBb1poLXJVRE9Nc3E2ZEFiS1FUS29rZ1VGb3JGcnVMbGN2ZFJVUEQ4NzJNZDJRM3padUZoWnlSSjVrSDZ4YWh2eHBscE5nTXUzUQ?oc=5",
+      "published": "2026-11-30T09:45:12+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "HVDC·해상풍력 수요 커진다…대한전선·LS에코에너지 매수해 볼까",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80V3hpR280OXN6aVhmVmZnYkxoSXg1SUkzNmVnSk1JLVNkVGVCNkxuR3hEcVlqNUIwRDhYVF9UQ0xfUEdFeXV6Sng4Qm9xeU1YNUtEOFFsX3dVQUFERjVmTk54TVVCWGtLX3lIdGxSbHA5bEHSAXdBVV95cUxQQXN2cTVFQURXOUh5QURySzNPV3lPbjA5VWZlYXVNeVpkZENwZ3RZRG0xb1h0NlAwZnlNM1cyeEtwRDE3azR6dTdMLUtrRE53NG8xajQ1ZnNia0tuMjJVZHM0NHMwUkItQnE1LWZJZlgyUktveTFXSQ?oc=5",
+      "published": "2026-11-30T09:44:20+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "배터리 핵심 원료 리튬만 골라낸다…GIST, 복합분리막 개발",
+      "source": "진일보 | 전남일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FTmo2akhzMVFFWW1YTDJ4Z3ZCQWNqa3NUa2c4d2NkNWNCTVhEWEViQkVqb1RJbG5TQVd1dWk2SXh6NU5hWXJ5akRlU0ZtUkVaNWlmdkhDODg4NjJZa2tPSU92WjIzTXdMUEFQLVNrNA?oc=5",
+      "published": "2026-11-30T09:44:16+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[In터뷰] 기후부 윤정원 재생에너지정책과장, “RPS 개편, 재생에너지 보급체계의 근본적인 전환”",
+      "source": "솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzLU5MU0NCbXRVX0NnQ1JNMFYxTzZ3ekNLdHdCdnJNdFQybTRTdzBKREY2MmpZd3Rla1JMNWR4WG5wNXF3UlU3UFA4bG10ajZGS3pvLWprc0k0RkhyOVZpMXFDamdveHUtdVJiWHVLLWc?oc=5",
+      "published": "2026-11-30T09:41:38+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[스페셜리포트] RPS 시대의 종언… 새로운 경쟁 질서 마주한 태양광",
+      "source": "솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95cjEtMHgtM0RNWXUyaGtOcmN2OV9qb0tiV0dpSlVBVEVRblVpeU5YTGVfODBHblVGR1RidVVNTnJONERteW0yWk45c056bGJNNkJmNGtkUmU2NXJoWEg0eHNQRVVyakFiaFFfU0pOcEY?oc=5",
+      "published": "2026-11-30T09:41:38+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "‘20년 장기계약’ 제시했지만… 태양광 업계는 가격·계통 불확실성 우려",
+      "source": "솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKOHVoMlZIX3ZUaXZPYUd4SG5KZVpDRkdjZGhnQlY5Y2pkQ0pYTVdFZWxxWFMxNzc3MWg3NWdOS0hwQTdlUWw4dmxkSWlSMmtrVDIwekJkYzc3VGxrYk9fVk56aEEzSW1nX1hGdGNDVDM?oc=5",
+      "published": "2026-11-30T09:41:38+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "케이스타코리아, 70·360kW급 태양광 인버터 출시 예고… 제품 라인업 강화",
+      "source": "솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0Ung4bnZReHotQlpTMGJkWEpnU0t2MDM1ZjdGS3ZfcGxlbW5UMlUzbng2Z1lFQ1FNNHdRdFYxd0dZOFRhbGpTc1ptd3A2ejl2THk2QVFkNEpVOTdudEJoZnpzWXhtbk9OYkRYeUtjMUI?oc=5",
+      "published": "2026-11-30T09:41:38+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[태양광 시장조사] RPS 폐지 앞둔 태양광 업계, 기대보다 우려… ‘계약가격·수익성’ 최대 변수",
+      "source": "솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9INVhoRWJTMFBxZnNSbEh1Y3YyNWJUX2c0NEhxV1MxWTFlZWhva21QNi05OU9HVmM1YlRyZEZJWTZXOXRmWXJwX00xbGhSYUtzVHYzSGs0N0NaQmxqZHVIMmlRVklvcFdsblU5SHpSWE4?oc=5",
+      "published": "2026-11-30T09:41:38+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "지붕 위 발전소, 안전부터 발전량 관리까지… 화웨이, 스마트 태양광 솔루션 제시",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CWFBaazBqSWVHN2liYTBhWVZHYXU0S0ZUdW5YcFBocHRSbDltYi1OR3FLUHYtaG1YclFra3JnTDQxUkwza1FzaWpuMEZNaHNoZDY2Snh0XzUyY1BmWjczNXhnM3ZYOHhmNE1YZ1hBYnJGdw?oc=5",
+      "published": "2026-11-30T09:40:11+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[In터뷰] 경일대학교 최은혁 교수, “이차전지 인재양성, 이론 넘어 현장 실무로 연결해야”",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZ0Y3UVQ3RWRsQkRsdXA0S1I5LUNzT1hpZGYwczVYVmJmbmNZOVR3eEhaWUpla1RXek9hSkVNS0xsemdrNHh2SnBrQUs4cEdzd2w3ZGdDLU1sTGxmUTR0cmx4MV9BT3E4OFl3UFlQZ3Jkdw?oc=5",
+      "published": "2026-11-30T09:35:09+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[특별 기고] 학교 지붕 위 태양광, 방학에도 일하게 하자",
+      "source": "굿모닝충청",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YNjdUYkRaRVNPZXJYS0ZHbHFzQ1hEclp5cGdxWEo1TmhVaURva2VPV1FSVTByaXRUajVYVTBielhTSGhXVjhGV2FwNjN6V1BvbmYtRWwza3hocDhveVprSTFZN3N2RnppXzVDOGhpdS1nQQ?oc=5",
+      "published": "2026-11-30T09:18:50+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "기후변화재단, 산업 전기화 위한 청정전력 공급·전력망 확충 논의",
+      "source": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Tzl1elpkb1k4MXYtYmxnMkp6b0RkbkNPWWNPV19heXR6aE9FUE9CSkpWUWpLdmRsbG1hbXItZW03d2Y3cVF5eHlCemcwdHF6b1M0YWx3dHJndTg?oc=5",
+      "published": "2026-11-30T09:13:20+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "변압기 ‘웅웅’ 소리가 사업 기회…석경에이티, 나노소재 도전",
+      "source": "이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxZHRFNXIzeTczREFYWmlxVDd5YjBDdERZV1NBYjdERnJmQzZaZjlmVXBMT2JJTlQ2UElIamNzWE9nZFlpY0pPLU11WHEyWHFsTldGTDF0eTYyRmhENUJvSWdR?oc=5",
+      "published": "2026-11-30T09:05:03+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "지하수로 냉난방·태양광으로 발전…한화 건설부문, 환경관리 장관상",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9va3FfbXlodnN1OTlTV1FzLWJhemtGTjJ4dVNPSlBTZ2FmV1RMT0g2dl8xNV9lcW5TYkFtbVhoTkFYN3NBS1pSdWFOX3hWNVp3dGlReHFsM01hNkRO?oc=5",
+      "published": "2026-11-30T09:05:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "미국 전력망 부족·인허가 벽...외부 인프라 절실 [여의도 Pick!]",
+      "source": "MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kRG10MWZwUjF4VUZCanJlcG1JM2FObHRrX2F0M2FhazZ5OXlib3IwcFdFRnp6LXZqeXo5ZlRuR0gwempxTkh4bXZBYVEtdUt0bVBtS1JNeEZ3SkRsN19V?oc=5",
+      "published": "2026-11-30T09:03:54+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "현대차·CATL, 배터리 교체 생태계 공동 구축…글로벌 시장 공략 '동맹 강화'",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeUZYRWxwNzlPUGVBYnc0Z1Q4dDFEYjFpcGNGT3l5a3pLZ2JGVVpUZDZiQVN6VHFzWTA1MDE1ZWVtOVZvTl81WmZ4WG01R05ZSnNRMElET0dMRnpZaGEzOEk5NA?oc=5",
+      "published": "2026-11-30T08:53:10+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "함평군, 청와대서 영농형 태양광 제도개선 건의",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVzlKZE9PVENWTjZLYXFpNHVtRHZZeHROS18xVnp4YzRHRVJvckQxLVlIcUNQM04xa25EdVphNDNlbG11dkRFR3M0WDBEWENPQkNtaEsyRnVZZHJrRFI4WHU4bDY?oc=5",
+      "published": "2026-11-30T08:44:19+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "하나증권 \"ESS·이차전지 수요, 우려보다 강해…과도한 저평가\"",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnOXZING8zLXJ4Mlh0dFFuVGhXYmtJQkZLMHdVSllxVjRGZ3YyUDFXeTJzNG9DSkYxV2Q0UU9pdGdZTnNFXy1ROFIySXVLVWsySGc?oc=5",
+      "published": "2026-11-30T08:34:27+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "천안도시공사, 천안역지하도상가 전기설비 안전점검 강화…감전사고 예방",
+      "source": "뉴스충청인",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wUHp0MVVVSXJ1YU1SY0R5YnVZM3pGblRfMmhER1VBbDJ5WjRUX2ViODZzQlMzS0ZCMkxMcVA5RGNhSnk0Z0E?oc=5",
+      "published": "2026-11-30T08:34:06+09:00",
+      "topic": "career"
+    },
+    {
+      "title": "[배터리 ESS 빌드업] [삼성SDI] 대형 발주처, 일괄 방식 선호…수익성 제한 우려",
+      "source": "딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CTjV4Njk1UE83cU8tOWJxZmNhbHFXcG1ZaW9BRktZZUNlSjhQbDJQR0wyNmdIT24ySk5Ka3ZuR1VadHN5VzJ0RVlmMDZTbm8?oc=5",
+      "published": "2026-11-30T08:19:44+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "中 굿위, 상업·산업용 ‘DC 결합 태양광-배터리 통합 솔루션’ 출시",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3gzUWNIVVMyWEx2NlhyYkZpdEN0Q2hiOVUyNWVBSFpybmxJWVItQl9vanZjRnd1T0xrRGZEczUtNXhvMW1ZRFZpcG5BaWhueDBxRGhzcTc2NVJHYXRnem9xV1BCR3o4YU5URGVZRWhtWW0ydjZUNF9lNUgxZ2ZqSVpGOUFNcHl0?oc=5",
+      "published": "2026-11-30T08:05:53+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "니오 온보 총재의 배터리 교환 승부수, 기술 넘어 충전망 규모로 승부",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVW1xZk9jTDVtX0FnUktUb0MtSnhlakRvdzQxbFhMZWxTRnpWUFFZSjVDRU5QaTdDeFFpcWc1dWhSQ2VDaWJmWlRTR0hBUlBQZF9ucXp5MS1rbG1WbVY0cmE4aDBpcWVpdllhS2JBVzBmR2pNeVdUcUFiU0k0VklFSXNZUlRnc0li?oc=5",
+      "published": "2026-11-30T07:28:21+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "진화하는 ESS, 전력망 핵심 인프라로…K-배터리 업계 대응 주목",
+      "source": "ESG경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EclhSSHJaVERWVTF0YzdXRXk1d0NmbTNjbXozMU9DRHlrVTF3X0RtVUNCUHQ5dHNsYmFXVzZqcXZ5SW01ckZ3MVlxVFRtVHVpQzN0RjA3TVJUNFExUzNJNjNFNTNjcFJTQXlMWA?oc=5",
+      "published": "2026-11-30T07:26:24+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[에너지 인사이트] 역대 최대 1.2GW 풀린 3차 ESS 입찰",
+      "source": "투데이에너지",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCUzhCTnhhMVFlWXUzQWo3VV9XRHdVR1JIN0lCTjh4bk5XWEhidkpja3NodFp3T04tenBuVWRqQzZVS1RpWnhlZFhhWU1JdEI2TVEtQjNSeERGUE5WdkZURUJINmh4aHB3WVBPcjRB?oc=5",
+      "published": "2026-11-30T07:05:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중",
+      "source": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJHQ1JGZVdpZ0RzQUpUN0Z5OVFsdHFhWklFM0pDbDNOOFIzQ3FMLWkyY29Ib2dGR3pSTmRTLWFERzhESWZkcFdoOVhMMWZpREVTY2NmMkFhVWtCblBLS244VUN6TkpEUWkyU01OUlo2ekFIVzZ0ZFZUOF9UMWdFRlNUSHpmaTZrNkJJ?oc=5",
+      "published": "2026-11-30T03:21:58+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "함평군, 영농형 태양광 집적화단지 등 제도개선 건의",
+      "source": "진일보 | 전남일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JMUVHU2tMUl9HOW5lRzdLdWl3WEtKakQ0ZXczWGNKOWVHd3RCejJYMG5JQ3FES1RyNDNfM0hYZ3FnaHRVUWo1V1RwR0VoVHV6TGM0RnQ4UEJJM1BqcjU2LW55QzQ4dG43d1lxYmhrYw?oc=5",
+      "published": "2026-11-30T02:30:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "내년까지 북미 ESS 생산능력 70GWh 이상으로 확대",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0ZCYlExd0NENFJRcGFEZThaeG5NVkUxRzM2TGxmX3ZDN3o5REdTc3V4ZWFES0xxSGNlRFZWcUxBNjJMNUNJQXh5LUpYa3VSSGJmUzloUFFiU3A4V0pYcHh4V3RaNjdoT0lfaDF0YnFxTzBKOUlNakp4dHZpWXNCamgtQ3VvRW9Pc3hUQlYycw?oc=5",
+      "published": "2026-11-30T00:37:04+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[중국 특징주] 창안자동차, 전고체 배터리 개발 속도…1회 충전 1500㎞ 주행 목표",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qTkk3bUZBeklnX25aWmJxSTJfenpITVh4RlFWVk9MdUhVQTY5a2lySzhvQldKc2VPTkRiTlhET09fVUVGcXMxT2N3c0JCNDRldjM2OF9fQ0EzVzBu?oc=5",
+      "published": "2026-11-30T00:13:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "빈-브라티슬라바 전기버스, 송전 용량 부족해 실제는 디젤차 운행",
+      "source": "쿠쿠쿠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Pd0d6R3M4aXBNbVdhYllnbEVVV0pqR1ZuaGZkcHNPWkZ6WlFjeXNuV3NDS2NSaVRJSTlyaVh6T21zcXdZMnBZaWJPNmkzeE9RcDk3ZU1qdjA4dw?oc=5",
+      "published": "2026-11-30T00:09:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "버려진 전기차 배터리의 '재발견'…새로운 자원이 되다",
+      "source": "제주일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOFp4LWRrTWt0blhGTGZ1eUZ1SVZZZnlJNDByN1p2VmtrQTJyTERWSnR1YTJTUXZyVmg3Y29CSWFXMXE1LTNOVExJXzdXRkFBcmNETkZHTllBYURxOXV6UzRJWEtaajhTMlYtbw?oc=5",
+      "published": "2026-11-29T23:19:03+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "대구가톨릭대 학생팀, 사용 후 배터리 에너지 회수 기술로 최우수상",
+      "source": "경북일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14VGJKYjhfQlZNU0RsY1NTVnVfM1hVZy1uMmg2Vm9CajBtNWEtcHBIM1VidUJKSzR4djdEVXRQWmJHWUMxMlZfaHNaYUhsVTktYUtDRFUydTFUOXFxLVRTZEI0bGpqMzZNNUMyRmYzbw?oc=5",
+      "published": "2026-11-29T18:29:42+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "아파트 변압기 이상 징후 미리 찾는다…케빈랩·한전, 5개 단지 실증",
+      "source": "뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nUm5IVmltZWRHUk9OX2hkUHJKZVdfMy0wZWd6cjNMRFdENDUyTzNNWFd3dldIVVZuOGJyVXN3eUZVSWdNVk0xQXhfWGV5dzVoNmRxaUZlMnVkM0o1OWZfMFdvXzhnbGNLbFJVamk5TQ?oc=5",
+      "published": "2026-11-29T18:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[사설] 햇빛소득마을, 전력망 확충·수익 공유를",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yVEdKZDNNbEtZU3RKNFF3aHVLaU1PYVRuWWxITGxxcS1ydVF3cGNXZmk2MXNoaDRRNDJYTlJBN1J2LUVVQ0Q1T2NqWUJRRGRydnlSTk5HWG5VTEY3SUZZdFhTVFdJYU44OUE?oc=5",
+      "published": "2026-11-29T17:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "공영주차장 태양광 의무화 1년… \"전력망·예산 없어\" 일부 지자체 난색",
+      "source": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FVUVjNDJHMG5WVGRCUmI4aWVQTjhvT201SjFUbkY3OTNpeF9UVENnblBJejhwbjBBTjdPZWdidXNPemw3M0NOZXAwY0YyaUg5WUJlWVItODRIVENxX0FpcE52b25nbDNnQi1IeEcxQQ?oc=5",
+      "published": "2026-11-29T16:57:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[Weekly Issue] 삼성SDI, 역대 최대 ‘제3차 ESS 정부계약’ 물량 63% 수주…SK온 37% 확보",
+      "source": "KIPOST",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xS09qbWZ3U29mcFNDWkMxQjhLT2tXV2w4OW5UaXFUb3p0R01LUDU0bjdWM1NQbXJKZ0NTX1hpZV95UnVzZk1pck83ajROQUhxRnJpaG9jakNXT3pSRXBzcDQ4eEplMFUwbXdqbdIBbEFVX3lxTE8xS09qbWZ3U29mcFNDWkMxQjhLT2tXV2w4OW5UaXFUb3p0R01LUDU0bjdWM1NQbXJKZ0NTX1hpZV95UnVzZk1pck83ajROQUhxRnJpaG9jakNXT3pSRXBzcDQ4eEplMFUwbXdqbQ?oc=5",
+      "published": "2026-11-29T15:41:04+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, 호남권 ESS 대거 확보… 전력계통 안정화 속도",
+      "source": "비즈트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UMXM4R1RrVi0xMFpOLUNsUDhWNzU4ZGNRTmcxU0FIUi1Xanc3OWQzaUlocGFuSWhQVFMzckU3cTlsdjFra211RlEydkdMQl9raGxySTltRDFCVGhTbUtIWEJZNVVyMlk2S1ZIRU4wU2s?oc=5",
+      "published": "2026-11-29T15:34:52+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[지방시대 新성장엔진]〈4〉제주, 물류·인력난 속 재생에너지·위성·바이오 육성",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oQmVXRlBmc2ZTcnJaTGJVbDB6alBYMElVZ0dnRG9hbThabGh0MVJCVjlUajN5THVrV3h1ekZrM1ZiSnVkdW5OejhwdGZudw?oc=5",
+      "published": "2026-11-29T14:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "\"ESS는 가격만이 아니다\"…中 맞서는 K배터리 3사의 다른 해법",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdlQwOUJKbGNiVUhMNHpTclpTbHZHVm0xZHpyZlJMa1FIT0JzdTNvVzNiUGtPOWxUY0kwanQzZzZhdVpNcG5kOWdIcDhhNTIzRUUzc01tNG9oU0F1Mm04VEE2RE5JUmNNQ285VWcwQmc2TUd6Y0V0SlVKVTNRbzlPWFdsMEpMQQ?oc=5",
+      "published": "2026-11-29T14:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "AI 전력망 병목, ESS 시장 성장과 K-배터리 사업 확장 이끈다",
+      "source": "산업일보",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1WXliMjJBek5tdTV1cHZ3LW5naXBLdmtVdWlhbjBzc2ppQzJGaUpYT25CNEJKUUFZZFRPTFFEQk96RDRS?oc=5",
+      "published": "2026-11-29T13:16:41+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "전력망 막힌 청송, 영양변전소에 길 찾는다…윤경희 군수 한전에 조기 건설 요청",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ldGUyRVNjZllyUzlTYkRqbm5wN2VidzBreWJkR0x1SjExTExFSGZXaldXOXQwd21PUV93VklaYzZZTkFKN1hzWlRrbERiLWkzOWMzYTFwSHZRVTVUWEU5WkxB?oc=5",
+      "published": "2026-11-29T12:44:47+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "동서발전, 당진 스마트팜 사관학교 태양광 기부",
+      "source": "에너지타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ILXZaS3VZajZ6Y3NTX0Q0dlZtYnRzb1o0YVNPaURPUjJiM3pTelRra0NfNG12eTY3RnNEenVzTmNtU2VkT2Q2aXpza0VwZjFrTU1DUmthTVhQamJMdnpObWJST3UyODFQcWZmLQ?oc=5",
+      "published": "2026-11-29T12:34:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "“욕창 위험, 얇은 패치 하나로 감지”... KAIST·칼텍, 배터리 없는 무선 피부 센서 개발",
+      "source": "특허뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lZC1pQy0xeXpHbzF5eXJadzJKQkk1TzBTYXBjN0NqcTJLdzBud1NfSUxLNU9LdDNWTC12aDlvSlFSYW90MHkwUg?oc=5",
+      "published": "2026-11-29T12:18:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "남동발전 평창 1500MW 태양광단지 조성 추진",
+      "source": "에너지타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iYXJkaGg2WFA0X1BZYVF2Y1pRMnRYaGlkN0FpWDR0N0RNMTVrWldjNGZPN2RPYTdybEY1R0lVVUFBUkVMaEZQZllKelVfYzVhQWNVMFNfNjZick1sYk5QckI0MkhEUnNacTk2bA?oc=5",
+      "published": "2026-11-29T12:10:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[르포]로봇·AI·태양광, 유유제약의 혁신…박노용 대표 “원가율 50%로 줄여”",
+      "source": "팜이데일리",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZG5QOExLWW1TRGRBTTBZQ09JYlF6RzMydFpzdnc5NDAxcHdBVkpEekJNZ3doc0UxU05iY3d1V3Q2YkxpUG5Zd29ScTZTeWdKdldoTzNxbDJ2XzJQclRhYjlOSE9nSGs4cVprcUFn?oc=5",
+      "published": "2026-11-29T12:00:11+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "유유제약 대표 \"AI·로봇·태양광으로 원가 혁신…별도 매출 1000억 돌파 예상\" - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9USnhoWGRCZ1BkOUw5Y0RFX1FJcTFIaHlDV2dOYUQxZ1o0Mk8wZFV1ZDJSczNNNDhuRGhtcDNyay16emtoWW1hNlhnMmdCb2hSbXNhOTllT3FtVTJFNE9xN2dzd3E2a0t6bGfSAW9BVV95cUxQbFd6azEwQmVENzZIOXNWWFMwQ3dWck1SNnc3enFuMU8xdkI1MExCLVBqTlJyMGV2TEFjVXllRWUxSUlma01UN0UyVVpsZDFQZTRVSnRoMWpwUHhQRDMxYnNkVVI0NTA5YkVXdUZwTE0?oc=5",
+      "published": "2026-11-29T12:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "배터리 없는 얇은 무선 패치로 욕창 위험 관리",
+      "source": "DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUzR1TjhTMl9PWGRnU19wak5xQlRSLXdsOFNpZUNDcnk4M0dTcjg1UFN2YUY2V2JYS3J1T2pVdzRpaUJxNG1YdTNFeTV4NHozREJSMw?oc=5",
+      "published": "2026-11-29T12:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "청송군, 한전 사장에 '영양변전소 조속 신설' 건의…전력계통 포화 해소 총력",
+      "source": "청송군민신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DSXp4NHJKMFdzZ0hvc3RUUU1DQUc1TTRISFU4UDJSS24xRTZSaENNaUNlZzlCVnkxQ1BoVlJBWllhSDliTHNOd0kydWF1LTRDd3BLM2I5RkEybTVzQ2pxSlQzLUthcVM0ZVpvaWFzUjR5Rms?oc=5",
+      "published": "2026-11-29T11:03:17+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "서진시스템 급등에 변압기·전선주까지…전력 인프라주 '환호성'",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vTTlvR2poR2VfX05DRnE1aGRRa2ZTb1VyeHMtUXI2QkIwX1pfQ3BreDc2TGg1OS1TcG5VMWJrd3Mzd1BqWWRtMGxzVDdQWkVNNWpLa2FSVThSNnlsTHlfdHFrc0hZd05kaU8xZVlUNTN3N2_SAXdBVV95cUxOMlhKX2tkVXRMSm1YN2djbHZPVFR3SEhKWEJva2tnVDMtYlRvUmhtRS03V3FtYlE5TGl3X1FSVl92cmpWZ1liSWNTdkxUWHNFM3BVUWtFcVBCeENKTGhDeXV3eUNsZG9mWkpfOHhDY3h6TFpSVlN1bw?oc=5",
+      "published": "2026-11-29T10:55:50+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "울산 부유식 해상풍력발전사업 속도",
+      "source": "국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oUHNQX1NjeHhJRFRQNGFDUGhHa09ERFJmSzZtdTlTYllSTE5sT3BIRjFSNENkS240UmlkbDV5czFsdTFaQnZEektMdmJuUEdiR19UdU85RDE?oc=5",
+      "published": "2026-11-29T10:54:22+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "표선에 79MW 규모 에너지저장장치(ESS) 2곳 구축 추진…재생에너지 출력제어 완화 기대",
+      "source": "제주뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfcUhWT1o5M2JkdEpXVk5mM2tXMlYzUEVBMVQ4UVdGbERBc2RKVjNpS0Q2aS1kQmw2YUdyQnVkZk9zcG0zUm5uWlUwQXZjU1ZUeGZTYnFBbThQMm1HM2JnczBoSVFoQ2ZPUmfSAW5BVV95cUxPWk8zUmJ6N3V1LUVaUUJNOVpfbUdEMkhNcEc0bk1RSXdoVjNzcW9vVWNUVXNySGhQSVR0YUNtWWJEZEl0NUN4eHhQOFAtX1drblBnSm13N1FwbnFsWVNCczlwZTdERl9janMtWlZwZw?oc=5",
+      "published": "2026-11-29T10:33:50+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 [위클리배터리]",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OYzdSSVNWemE5UUhqWWtETVlycFRBTU44akUxYURsUXVWUzdMSGVYT0xDNzFVOUdDNXkwajJJTzZnMXZOTE5WYXduVHI0a180RkxqMzI0Nkk2ZVBvWWhub1F3?oc=5",
+      "published": "2026-11-29T10:21:16+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "전남광주시 재생에너지 인허가 기간 절반 단축…중앙 권한 이양과 자체 AI 혁신 결합",
+      "source": "https://www.2news.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SDlVNk13dGNpZGpkT2hfcUhwcHhLT1JqdWdEd2kzRDJqVDhESVBCNUVvbEFKQ3c1blRBWWZSZVhDTGRlV1dsMlNiT2pGRjB3N3A2ZHh1d0FyRVgxRFdDdmhsbWZhaG5E?oc=5",
+      "published": "2026-11-29T09:45:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xUjRpTE9ubS1neEI0Z2pOeU1WbnpUdHJVNHFDRVhvc21ZdFlHaGd3a2o4XzRaQ2RqS2FraUpuZDVCZUp2VGZ6cnh2SGRSMWZTcDktZGxBNk1Hbm5ENWk0ZFRHSEN0YjNzRkE?oc=5",
+      "published": "2026-11-29T09:20:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "알제리, 태양광 760MWp 가동…내년 2.44GWp 규모 발전소 추가 가동 추진",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44ekMyNkdDVTF3MHFHRjg5VFM5VFlGNmpXYk9Ubmthb0ExX3VxeDJmS0V3T1k4MG5pTWUxLUZNOW83SkFjM2RaVmk0SHlnc3NrdlVjc0ZZWjhFbm5uYXZRS2ZWX0hIWmcyMnc?oc=5",
+      "published": "2026-11-29T09:15:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "독일 태양광·배터리 대기업도 경영난…에너파크·바르타 매각 추진",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1maUZHRGdGUGNUVGxPYm1kOFJVT2EzWnR0N1cwSDFLNnNkU3BjTi1CMG5hVWtyNEFlQllCTEVSanRWUlFaM0xJcF9kVWRVdDhrdEQ1aEVWY3p6SHpxdnZFcFBqUTlWZ0JJMFE?oc=5",
+      "published": "2026-11-29T09:15:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "풍력발전시설 종사자 교육 사고 예방 강화",
+      "source": "제주도민일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0VmtwVWJIOXpTNHVCQTlNbkY2cWtkdjFNaTh4Y3VCM1FuemFORk9JX0JyTXFvTzhfcHJaNmZhNmJhX3ZEcGNPdnVLRURzYlZYUWUxZjBaRVplcmZYRGt3QjhWVUVONk9xT2VFWTZ3VQ?oc=5",
+      "published": "2026-11-29T08:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "윤경희 청송군수, 영양변전소 조속 건립 강력 건의",
+      "source": "경북도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yeDdzQjVYMHJrd21fZzJpVU1lZ3dDd0Fxc3Q5X21od3p1ODRxRExXYTZUZkhpd1JqZ3dnM01acW1IYU9ZN1g0UU9SY1ZKWmFKWHZBWG43NjdMYkVlMUtxc0ItUktVOFQ1bWc?oc=5",
+      "published": "2026-11-29T07:29:29+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "영국 전력망 불균형의 경고…원전·전력망 통합이 해법",
+      "source": "에너지안전신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uVjhTY0tKOGo5Uk9wNEZJMHVhOTV4MEo0MVhxUnNJZmsyUVdZU0gyOXloTHpGcXMyZFlWSkVIRnRneFpodUpMbU9qQ3dEbExaanVhaGFXLWVKTmptTjQ1NFlTeVc?oc=5",
+      "published": "2026-11-29T07:12:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "AI 데이터센터 전력 안정화...전력망부터 서버 랙까지 에너지저장 통합",
+      "source": "지티티코리아",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tb3RPcTFkSU5xTjVfSmlobGlUYmN1T3FvVFBLOWI2TXNQMHBkMlpYeWg5TFA3a2xQd2h5M0lkMVc4RURNRUpoLTdCM2dLVHYzUGVMNkFHR2Z1aWROaDRraGNyRkdSOHREM3c?oc=5",
+      "published": "2026-11-29T07:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "영국 전력망 비용 하루 7300만 파운드 급증",
+      "source": "에너지안전신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XY1BDMjl1WDdKRVdUbjFCeUpIVXVBbUE3UVVHUFFQQ2JsMnBJQ1NRM0ZJUWxkZXZ5alpEZWdrSS1RNm9OYjRUbnY3T1Q4a0s0aU5JaVlaTVlyUWhJbWpaT1l0T0s?oc=5",
+      "published": "2026-11-29T06:25:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "(해외환경뉴스) 주택용 태양광 패널, 극심한 더위 건강 위험 줄이는 데 도움..",
+      "source": "제주환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3UmlLSU5tUFlUR2JZMExxMXhIb2Q3N1U1NnJaal9pZWhXbUQ1NEh5NTN6WVZoZEZCTlRmS2F5RG9oNy0zT0xPbERXWWNsNzdxN3VjQVdLN3Z4YWpKQnpSVzJNSXFUSERB?oc=5",
+      "published": "2026-11-29T06:18:57+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "2035년 재생에너지 100% 도전...제주 \"수익은 연금으로\"",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sX0YyQjYxcXFIRlpyR0NJQ2lLMTFkMTZoalVweVhwRXpZUGdrakhJdlZTTk1QZ1l0NVliNVRIRnhvOTB0NVNUR3dRQmJ5R1pOMmZtLV8zSXhhZHprdlE?oc=5",
+      "published": "2026-11-29T02:30:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[12차 전기본 의문점③] 누적된 전력계통 문제 어떻게 해결?",
+      "source": "뉴스;트리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9raXdwd0tfdUE2dmNOZnhGcGh6YVd0Y3NCNU1HM1ROV2YzYVFWbFhHSG9Yd1o2MGE4VVVScFZrZkcxZFBicUlkZ19pTUg5VFFOeXpaZW9fdGFWdXFZLW5Idlhn?oc=5",
+      "published": "2026-11-28T22:06:10+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "걸음 느려지고, 만사 피곤하면 ‘노쇠’…몸 ‘비상 배터리’ 방전 신호 [건강한겨레]",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03TTlxV1ExNUhrS1k5VWZBMmV1dXMyRzVGYUV6ME1TVHN3VTN1Z0NPdGgyMzQzaVRqaGNna0s2M1kteWgzaEVXTFVRRjJYa1loLTh1dXZmUFJQVVFiZmwxbENfOW5BaWttNmo4dFAyTQ?oc=5",
+      "published": "2026-11-28T21:55:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "\"24시간 AI 데이터센터, 재생에너지는 역부족\"…전 석유공사 사장의 일침",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRlJBeGRIYV9BanlaMVlBME9Uam1kTks2aGE2MmFSYlc5SEhMT21rNHBnLVA4eXdIdGN6MUJqN3ROZzJyTVloYnBBdWlGX1M3Ul9PTERDSnNFaW1zZ1RTYdIBeEFVX3lxTE02RmJ4aVAwdDV1VkNIdHFYZHc0VjRoeGlRMHdQYkZabGhpU2RLSlFQUGRmS1Jua2p1SWREZDROWlRwNktDeDJxd0FPYlJDOTJlal9jcldMWXhBWGJtNEd2UHNLREJpVkxqeTMweEpMc2c0ZFZUZGg4bA?oc=5",
+      "published": "2026-11-28T20:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "신평택변전소 입지 선정 논란…주민대표 6명은 누구를 대변했나",
+      "source": "뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FVHY5TVpabWxSQVh3ZWdvSXpkUW9hVnFqUS1WVDZ5ZXgwcVR4UEJ2cWVIRFVxeE1kWTdNLWJValhLa3YzcHNWREdubGJFU2FhS3dVWXN4azhmRWpjb2c?oc=5",
+      "published": "2026-11-28T17:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "한국동서발전, 4032MWh 규모 '전력망의 댐' 구축…에너지저장장치 국내 최대 용량 확보",
+      "source": "이코노미사이언스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAza0gzQWZKdks1MXF2Wm42ZDNTNXFORFBxQ1lSVzFLS0FlYVdaMVpSYnJYR0YtbFBhRHJNVURob3o1bVVYdmd1bmFFbERGN21uZVEtcjhxaTk4RVhIOE1hS2tVQjB4VXJ1c203d0gzMA?oc=5",
+      "published": "2026-11-28T15:09:12+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "AI 데이터센터 변압기기 설명듣는 이재명 대통령",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZGVyREUwVV8xMEwxT1E5ZzlfVV9kOWQ0cHRGaFQzSWRyMm4wZERUVVc1SER5Y1psY1ZpMm1ySW1RVkRybkVBWFFickhna3Ffa0FOZkFJSU1JRjYtal9pSdIBYEFVX3lxTE5vZGVyREUwVV8xMEwxT1E5ZzlfVV9kOWQ0cHRGaFQzSWRyMm4wZERUVVc1SER5Y1psY1ZpMm1ySW1RVkRybkVBWFFickhna3Ffa0FOZkFJSU1JRjYtal9pSQ?oc=5",
+      "published": "2026-11-28T14:03:22+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "재생에너지 계약시장이 지켜야 할 두 가지 시장 신호",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QSV9Yb1ZwV3ZpdFhFNHpKc3BOUmNWYnItVDJpX0NNckhaRUYyZ2tfUVVWV1VhY1ZoZUdsTEFDX01mNWlUZWN2YzNGNmpVR0E2eFVzRVh3?oc=5",
+      "published": "2026-11-28T12:30:34+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[배터리의 역습] (10‧끝) 불타지 않는 배터리는 가능한가…안전이 미래 경쟁력이다",
+      "source": "한국재난안전뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yVHJjQWhXUnByNzBJZkJTamlBdnN0QkU1NmVfZHMzeTVTcV9TWEQyR19uX0JxZ05xQmllVjY0eVRacjc3RnU3dlRMM0hJeGtBRnJTTlhGMGtvM0dodWc?oc=5",
+      "published": "2026-11-28T12:27:15+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "환경측정분석사·송전전기원 시험…기후부, AI 부정행위 방지대책 마련",
+      "source": "cpbc News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtLUNOTWN0LTI0ZWFuRUxZelV6TWhSUDhWejBGT29zYXpIWVVWbUxpNWdkaVRwQXU3ZDFOYUlrY3p1QV9xcTRpdTJXanVDd21O?oc=5",
+      "published": "2026-11-28T12:20:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "8년 공들인 니오 배터리 교환망 대외 개방 임박, 지리자동차와 손잡고 생태계 확장",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQME1keTZ3S0pZbXVSS1dDeTh5TlRaTDdvU2tWWDJ1eEtFRjJRWXJwcVMtdUEydGxDVzBuY3NLMVZmWFd4OHpVNFNTREpXQm5MTzVNaHVEU0FEOV9XME9Eby1LM3l3NXM1cmNqQ0ZVMG9nckNHQjJOTEJTc2ZPX3lERWgwZ1g0RVgw?oc=5",
+      "published": "2026-11-28T10:47:59+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "창문으로 태양광 발전하고 AI로 발전량 예측…일본 간사이전력 실증 추진",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qaGkybGRpN2lfQ3pxcDVDVUF4eDhLNGdfMno5RmNvdXhoN2RmTjRMQXlXN3p1VDJMLWY0SkRYU3h4QmZ5TklUVkhEc3d6c3d0VVJwSjJVMmp0SUdoUncxaTFkZ1JZWG5lQnc?oc=5",
+      "published": "2026-11-28T09:20:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "태양광 패널, 새 배설물로 성능 최대 11.4% 저하…빗물 세척에도 한계",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VYzc5OEV3TnowczRUcUZ4S0ZrWWlRWmlfSjM3MlNJazFGTk1FXzBlZHk3dU8yX3BCc0lyeVAwYWRfUHl6LUIwMVRWYllyZVZuc09zeGZ3c2hmTUJZVHFSUUJDUVE4Y0JzRkE?oc=5",
+      "published": "2026-11-28T09:15:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "주택용 태양광, 폭염 사망 위험도 낮출 수 있다…일본 44개 지역 분석",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TNVJ4OWlTdHB4R3hZbEJndEJ6NTROMEt5S1VFdmFmMVhkZnZUNEJRbF84WmxoRFdYeEVzbGxZekRXT3BEVjYzTFRHVGttZ2N2eGZ3Y0wxOWEzQmlwczBhY0pYYnBLZjlDdGc?oc=5",
+      "published": "2026-11-28T09:15:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "태양광 전기는 왜 버려지나...재생에너지 100GW의 숨은 병목",
+      "source": "뉴스펭귄",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVU5HU253aXpKYWZnZXlzWEtGQlA5RDR3aTMtTHJUcWdBbW0zX2hETm9QSC1SUEtGZmpMeXpZdTBsblZwQldpTUZWRmdYM25YbGVCaGpLYkZoNXBrTFJTMEl4emxCTXFDOXkwcXZn0gFyQVVfeXFMUENaYlljXzFNWERkLU5iYXNIcWp6MTlKRmltcGYybFJNWVZCLU0weThNYVY2RHNGbU9IcWZqZEFTcV9oUGVOdmJ6VWk1eTBNYnZ3S3RlWXZNdGlMZjZPRU13a3Q0Qi1ieVUxaHZ6NEEzcGFB?oc=5",
+      "published": "2026-11-28T09:13:39+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "전력망 연결에 최대 10년…데이터센터 개발사들, ‘자체 가스발전소’로 돌파구",
+      "source": "MIT 테크놀로지 리뷰",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPLU5IWUpfcjE0ZVFPZDFTMHI0MzRVTmphMERncGp6X0VTUkdseWNDYy1lV0tHOFNfRTVmclNQaE5BU19lRlpEX2FCLUxkQk0wMFdVeWN4Z3lmSGZZdzNaNk1mcS1NQ2QzSldZcGpreTJGS0ltUW1EbFhGRlR5NXVQVU11aUpRMnJwQ2R1Zl9pV1B3Z1k5MFlaeFR3aWRVN24yb3NQZEw5a2Ffb2RXUGlmYTgzMk9pbGlKSUpIdXU3TjBhUnQybmZENURfSTFPYnlGSHpuLXU1eUFBNEdFVzJkbWtUdUlWZ20xZnNsajBiTTZBTDFPWHBOSlRkY3ptSUVoaDJDYlJON3VtMlByenpUMUo5ZlpzLTZSMTQ2YWVMdzNrd2RkRlo0QnltTC02TXV5a1diZTFvQllmX25fc21IbDRR?oc=5",
+      "published": "2026-11-28T08:00:33+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "폐배터리에 리튬 이온 채웠더니…새 배터리 성능 99% 회복",
+      "source": "DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtUjVDczlGd1VQOGRyOE1FQWFFUjFDbmtzNFk2TGR2SEtlVDY5NTBHa2NKTTFaNDY0ckUwSnJoclpncWw0aFpqTDNSZWFZd0F3Tl9CUw?oc=5",
+      "published": "2026-11-28T08:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "이노빅스, 차세대 스마트 아이웨어용 배터리 수주…기기 형태에 맞춘 디자인",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDd1ppcTk2Ty1MUUFpZnRfdWdBb2NVd3Nmc1VFYWtVLUZpX29LeWE3TVkwYXI0eHktN3NKZld4a0x0ZkFaWWo2cXp0M2RDQmFrR25FLWk2Mzl2R1ZLOHY5YWVrbw?oc=5",
+      "published": "2026-11-28T07:50:22+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "GM의 배터리 야심에 무슨 일이…'얼티엄' 양산 난항의 민낯",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qY2oxOXUyWkMyMTBPanhrd2ZTM0RuSk1DLU1vaS0wWEF6UnNNUE45TVI0cUtMd0RBRGZpTGtXaDFnVnFjSzFMc1BIYjVJLXVtb0d0VFlyMnhoa0E0WXc?oc=5",
+      "published": "2026-11-28T07:40:07+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "나트륨이온 배터리 피크에너지, 1.57억 달러 시리즈B 투자유치 확대",
+      "source": "와우테일",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DV08ySlJwWWVfYlRHTWRLenZxNElENGQ4TTN3TjNKOHZMX24tQXZkdGRDMEE0NXBpelNUNnlqSG1Gb3MzZkNZTGlJaUk5eWM?oc=5",
+      "published": "2026-11-28T07:04:41+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, ESS 입찰 672MW 확보…누적 용량 국내 1위 달성",
+      "source": "부산일보",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GODk0NkJLWEw4Wk5kbmFzSXFfSGpGcFhEMWNtRDRxUU52clJBTUpKLWllbmJzaTk2NmlKcFhKclppNVBYVWJVeUZ0Nm9LZkZGSEMzaXYwb2lUQjhONldYQ1ozaWdORGlMdDFJaWQwZFNRcWVEV0YyN1N2NA?oc=5",
+      "published": "2026-11-28T07:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "“배터리 떼고 세금 깎고”… 정부, '반값'으로 현대차 구하기",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81aTJvRWVVUEdRZ3ZQZlJSX3RTamhyY25hS0hJcFJTUF9PdzY0dzJ2S09YOXpsMlVaaVh6WUx3c2gwTUthZEZDcVJCWkNJdzladTFnaHU5SDJlWXBOMHpUd0hpc0JieU5ranhIWFQyMy0tS3hV0gF0QVVfeXFMTzVpMm9FZVVQR1FndlBmUlJfdFNqaHJjbmFLSElwUlNQX093NjR3MnZLT1g5emwyVVppWHpZTHdzaDBNS2FkRkNxUkJaQ0l3OVp1MWdodTlIMmVZcE4welR3SGlzQmJ5TmtqeEhYVDIzLS1LeFU?oc=5",
+      "published": "2026-11-28T07:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보",
+      "source": "한경매거진",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeG1JUGxXeUNwelpqdF8xenNqSnFBRmkxSHprUDFEWGVGRFU4b00tT2Q0a1Z2cTlZeXMxdFhSeGYyelhNZ3huZEZTX0s5S3BoTUhKbWQ4TXhqYi15cnhvZXFHQWhlUFZMSC1Eeg?oc=5",
+      "published": "2026-11-28T05:45:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "한전 변전소 건립 '밀실행정'…주민설명회서 화난 주민들 '중간 퇴장'",
+      "source": "투데이 부산",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CY2dKTEJHVXE4dXM1dkJ4SF9ub2ZjX0gzTExJNVJXbUt3a3BFdkN4TndieG8wZ2dWUXU4aS1lbkUtSWxxUS1PT1NIa2w5UVlhZEkzVWRCQmJKZmhjRXczUkxtNlNOMS1uYVVr?oc=5",
+      "published": "2026-11-28T02:26:56+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "유럽 \"배터리 폐기물은 금광\"… 역외 유출 막기 위해 강력한 통제 방안 추진",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdUt0VmlkNTZSY0JXU3pldjBOZzhaQXg5anlvd25pSUJoMlF0VnZvSkRILXRjUlV6LV9pNEwtVGVSWk0zQUxsZ1pidUFWSlJLbzJ6cm9XUE1CejVG?oc=5",
+      "published": "2026-11-28T01:04:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "폴란드, 배터리 부족에 EU 규제 완화 요구",
+      "source": "기후에너지경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xRzdYUnh0bHBZaGhzUUJoNE9sdlRHb1U1WGpHczBSXzd4clJJS2VPUTNjYjhHZmdzZjFvMm41NEo4ZzJ4MEl4bDZOTEVCeXdmMGNtd293c2Y5Q0dPNXNhb3FQeHI?oc=5",
+      "published": "2026-11-28T00:05:24+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "“K-배터리, 글로벌 특허 경쟁력 높인다”... 지식재산처·이차전지 4대 기업 머리 맞대",
+      "source": "특허뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ibk1UdjRTX29vX3JodGJjSFJnLVgzaFMzbHA0WFpKTk13UzJqMUM0WTlrSGxEOVByMjVkU0x1TVA5WWE3b1lQQw?oc=5",
+      "published": "2026-11-27T23:58:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, '에너지저장장치 입찰 672MW' 확보",
+      "source": "발전산업신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iNUN1Y08yX3M2QUdZbnVOVDlGM1Y3ZHVZUzRRWWV1WVFmZTBXR3RIXy13ck1VcjdseS1SaXJ3amlYOGw1bndOX2tHWm1QdzNTR2pCalZFT05RNk1rMUpwY1dIdHFJSjJt?oc=5",
+      "published": "2026-11-27T23:29:30+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "남동발전, 평창에 150MW급 태양광 발전단지 본격 추진",
+      "source": "한국전력신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGSGsycW1uMU92clV6c2JVTWo0VGxUanJMWE5qSDhROTdzVExMX2EydE9ra3M5dkpHdzQ0YktkY0VjWHoxVTY5WEhveUs4UG1Vb3VHY1dDc1c1UmVYNndQTGxKX0hDZkxaVWc?oc=5",
+      "published": "2026-11-27T20:49:04+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "전력망 안정 위해 전국 14곳에 1,194MW 규모 ESS 구축",
+      "source": "ebiznews",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42djRQUGxMU01OdTNqTmNjakhXYXUtU0IwenRvMWJlU0RlcVRLbWlnRlA1dXZKOHNCMTJreWNGV0hsSF84c0Vsd3JObXRWc2kybFhibktxVTZkZE5sU3lwVEdqVjY0UnZaQ3hj?oc=5",
+      "published": "2026-11-27T19:48:07+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "정부 ESS 최대규모 입찰서 삼성SDI 63%, SK온 37% 확보",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmd3RkRsblRpeDA1a2UyV1dGdW5LWkR4WEJIRUxRX2RpRldxTzByV2xULV90b29JSnlueTZVVmREc1d4UkMtV0dodWgtRWxZWVY5TVZWQWRjbXYyWThkU25Sa2xEVUhyQ3VHaUZ4WWpSYkItbGxYX3ZSVXY3UzJ1bzBoaXXSAZgBQVVfeXFMTWl3djRxUld0MmYzWUxwTUNwZ0I4T1JxYnp2YlVrdENvMTlTWXRfV2dYdTFBcEVFaUh0OXNOTDZIX05JLUpIRGlEMlBBYzMyYUx1akdncFF5SVNBYmhPU3BMRVRYaWdOUFJWWXBkcTNHT2RtSFdtREhoYnVsVEk5cURDSnQxYzlfbWVhaWFLNFhHX0NGUTFOWHo?oc=5",
+      "published": "2026-11-27T19:20:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[ESG] 재생에너지, 2027년 RPS 단계적 폐지되고 계약시장 신설돼",
+      "source": "대한데일리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NSnFQV2VUUXpOdFduSnpkajdhTEFSTFJWYW50WHlRc0xKRGhXSHd4dlp4SFlWa0o1TlZ0QnZkbndTMGY4T0RkdnNZMGpjWHBpcWl5bVNTdlhnTFJmS0kyeVlJT3hwcmxvVjhJ?oc=5",
+      "published": "2026-11-27T18:04:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "동서발전, ESS 중앙계약 시장 서 672MW 규모 물량 확보…재생에너지 확대 기반 구축",
+      "source": "에너지플랫폼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02VEZIT09Jc1ZzdE9YNW1QdTZDdmlmY292eERhWERPaEdSVDAweS1ZMk1FaGZsVTJuRlI1TXVubEMyTWczR1A5eEJpVzRRTnJBVjFGSFdkQlZZT3dxX3lFWE9oZUY4Z3JHT3hDd9IBcEFVX3lxTE8zU25sTnhzSVZ5MGN2elo5bFV0UzRURWJsSk8zNHA2UHZRclh4UGRsenY4ZFpudkUwZGg3YVVfT1JwTjRxRzJ0VWs0OEpFTk5reE9GbjAyczFHRzU0a2dwSEZQSmVRZ0VQRGFlbFhKRnI?oc=5",
+      "published": "2026-11-27T18:03:56+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "인텍에프에이, 아산 신공장 시대 활짝…대용량 ESS PCS 거점 도약",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TzM5c1N6NlRQRmYtaUUwM3R0YWRqRE5BRFlQeVlzbmo3ZGJ1a2xsd2ZFUU81TjRDX25NTldfT2RySlBpS3E3SWdYQ1JRUk50X18xNXBYdjRfZzhWQlExUzBCazh5bG15Z0tTZ19UYUzSAXBBVV95cUxQNU8zOXNTejZUUEZmLWlFMDN0dGFkakROQURZUHlZc25qN2RidWtsbHdmRVFPNU40Q19uTU5XX09kckpQaUtxN0lnWENSUVJOdF9fMTVwWHY0X2c4VkJRMVMwQms4eWxteWdLU2dfVGFM?oc=5",
+      "published": "2026-11-27T18:02:50+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "'삼성SDI가 웃었다' ESS 중앙계약 1~3차 60% 수주",
+      "source": "이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xSkFCQjNINlcxSzRxZGttRS1NTzE5bHNoSUVtUGE1ZnhVYUtUaklTOWNRdV9ObHpGVjdtUGRfWHkyb2NwYVNPdVNrREw5WjRUcDFIdDllU3l5R1IwSHdjR3FR?oc=5",
+      "published": "2026-11-27T17:41:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
+      "published": "2026-11-27T17:28:11+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "위제이, 산단 태양광·PPA 도입 효과 분석으로 ‘성남 기후테크 컨페어’ 최우수상",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQVphdEZjcE5mMy01WnlqVmdGbkZXTlpLSjBENlo1M1ktUjVxMnhSb1IxaFJGUVNhcGVZbEVja3dRYi0wOFh1cUk2R0lsV2JJbVVlQWwxdGtpSjQ3QjhrLXhCaktVTWNzNHl5MGJBQXfSAXBBVV95cUxOT0FaYXRGY3BOZjMtNVp5alZnRm5GV05aS0owRDZaNTNZLVI1cTJ4Um9SMWhSRlFTYXBlWWxFY2t3UWItMDhYdXFJNkdJbFdiSW1VZUFsMXRraUo0N0I4ay14QmpLVU1jczR5eTBiQUF3?oc=5",
+      "published": "2026-11-27T17:26:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "재생에너지로 첨단산업 키우고 발전수익은 주민과 공유",
+      "source": "에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UMWhFY2J4aEdnZGdmbHo0cTBIdUdCZmdLdEwwUGdFeWVrbWFYaTg4bDVJUFJsRTRRMUctN1ZsTEFvbllQRmRlWlNGOGozTUpaQmJ4ODdXYi1pVVdjellVaFVkaHdfU2FmWUdFSUpPTnV5Zw?oc=5",
+      "published": "2026-11-27T17:24:49+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "전기차 대신 ESS로 눈 돌리는 배터리 3사…공장 가동률 방어 나섰다",
+      "source": "더트래커",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sZkpYTk5FZHIyemR5ZkFhbXRQMGI1M1RlLUJoLU1obG8wUHhpQU1VQkFFR0RrXzhqS1o1VlJBNEdFckNVWF9GcEs5TDJtNGYtTXJpaXloNFQ?oc=5",
+      "published": "2026-11-27T17:24:08+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, ESS 확대로 호남권 전력계통 안정화 추진",
+      "source": "국토일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MMG9aR0RKRlI5SW9XZGNneTJfWDlIYmJYbmRNVktzSEQ0V0ZPUG9pNW1QSlVSUGZJMTAzMTYxeVkwSGg3Y0JHVVdzNlgxczRsZUVxWmxEYm1PVjBaSTJFTm9BNnU?oc=5",
+      "published": "2026-11-27T17:18:13+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "필요전력 적기에 공급하려면…\"전력망 확충 넘어 전력시스템 전환해야\"",
+      "source": "뉴스;트리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13ZVNlbzBzZVNGMThPWUtHS1ZrQ1JFLVNUcE56ZDNlSmRKQlA2YUNsT0M0aUN1MGNMMm52WUJia00xcXpzOENNbEc4VE5vUC16bDlUS0tqaHFHUmwzNGY3Z1JB?oc=5",
+      "published": "2026-11-27T17:11:54+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "풍력발전 3GW 시대 눈앞...유지보수 산업 육성 ‘시동’",
+      "source": "에너지신문",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45UWhqN0pyb1IwRUxFQ2tUbkxleXhKTzNSSHE2bFlyQVRmbzA0OFRUc3pMcEZBdDFMYkt4OXRQNjFxeGVpTkVkWWx2Uld4dFRtTDRkWkZpNXpoUEJsal9ULS1yaUUzNmRhWE92MWtoY0JBZw?oc=5",
+      "published": "2026-11-27T17:08:41+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "美·싱가포르서 잇단 대형 수주…K전선, 해외 초고압 전력망 공략 순항 중",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tS2VpVkhzS05tQlZETHJ2dUhvWEg5TG9QM1BQeFJmQ3ZXVmYtWDVzZVgwQnI2Q1I4VmlBanFLdzVISXgtM25CTnZTRFFBTWhLOFFOZVJjcXhkOTA3QUZVOHoxd1JFclpEVFpUcjI4UWJJOVXSAXdBVV95cUxPYjRTRWpYbGxfTWJuRk5CTFRGVjNOQl9QLV9CSXMyb3hjY2hORG9WeG5Oc2hXeUJ2ZjRRc2VvRVNsUm1ybGpzTXBQZWVsOXl5ZTg1UnI3bXlmQ3VQQ2lTNWZMVmYzTWpiV09pMTdobk9vSVJEVl9WRQ?oc=5",
+      "published": "2026-11-27T17:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[집중점검②] 중국산이 잠식한 태양광…국산품 되살리려면?",
+      "source": "뉴스;트리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mV0s1VlhnZjI4Y2VlYjRUWURXM0pSLTNaQy1HNi0wNUE4OTY0WlRmajhmR2NKcW5EcExETkJiZVhJczFoQVJzM05GUXpJc0pYbVdBT3Y5aHdHUFlHZDZScmtn?oc=5",
+      "published": "2026-11-27T17:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "“녹색에너지연구원, 재생에너지 이익공유 방향 제시했다”",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HRXAwbGpZR1czbWdEc3dFbkFMbjFCTXZJSDFyT0NUSTlKWXpGdXhZQnBQdVlWVlRNWjVieWZzdWNaWm9SbzRkMUZ1N1NtVjEtQzBuWU9aaGxuc200ME1MT0VWdkI1Ri16R2NVOVBrVnpZZw?oc=5",
+      "published": "2026-11-27T16:57:19+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[배터리이슈] 3차 BESS 중앙계약시장 낙찰 ‘물량 안배’ 뚜렷...삼성SDI·SK온·동서발전 약진",
+      "source": "산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxZkxWbnd1ZUNwUURtTFROV2poVU02NE5NRXBlWDRlQ1R2cUpad21TWm1wM2VkZTZlcnQ1TVlYU1ptRnpGMEZrSUpTZDZwR3FWRXdoTlhLdFE4Zjlrdk9QbGs0TkhjOXc?oc=5",
+      "published": "2026-11-27T16:43:03+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "2조원 ESS 물량 양분…삼성SDI·SK온, 국내 공장 가동 탄력",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RVGE4WjJWMFFrSzNZTzNySktLOVJISjQ1SnBKNGdpejJjR1NDZEF6ZW5XUmk1SXpxZXhRUkEwRGxUbmpOaVFVSE16MTRfM2N1b0dkbjNn?oc=5",
+      "published": "2026-11-27T16:32:08+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "AI 데이터센터부터 ESS까지…포스코, 철강 새 수요 찾는다",
+      "source": "이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yQkZMNnpQLUxoWmptTjhRZGVjSU1Xb3lhTVl1QV9NSDFHU3pQNldQalRlelV4eDdWWHlxNHVTMFlOejU5Z2lraTFKS0NZQTUwMDg4RFdZY3BrcnJQWEhIUm1B?oc=5",
+      "published": "2026-11-27T16:23:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "청사포해상풍력발전 5년 만 재추진에 주민 반발 확산",
+      "source": "LG헬로비전",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTDBaYi1mLUFXalVwekdveDhlVEpQQWhwTnNYZGJpTDlhaVF0MUNUbnJxOW83cEJyNXhKNDdwaXRuWExLZ0FpZEE1VHRHTUt3ZHNGSVI3aUNwNzMxaGNlUEQwODJ0NUM2cG1fR0Z4U0lKM0c5YkHSAXZBVV95cUxPbkwwWmItZi1BV2pVcHpHb3g4ZVRKUEFocE5zWGRiaUw5YWlRdDFDVG5ycTlvN3BCcjV4SjQ3cGl0blhMS2dBaWRBNVR0R01Ld2RzRklSN2lDcDczMWhjZVBEMDgydDVDNnBtX0dGeFNJSjNHOWJB?oc=5",
+      "published": "2026-11-27T16:17:42+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "“풍력발전 유지관리 산업 경쟁력 강화한다”",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nenNHNUE5emh4NEN4ckhFdnVXM3Q2REVfRjdWZ29rSnpWZ0dmVHpUUVFQaHNzNzRERjBIbnhKTzdfSVJOMTBicWR2WjJkc2RVeWZqdlctRUljRVdiRnRGZDhOSmcxWGdrNV9yMkNJTnJwdw?oc=5",
+      "published": "2026-11-27T16:14:47+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "동서발전, ESS 중앙계약시장 672MW 확보...누적 용량 국내 1위",
+      "source": "산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NbGNoRUNkdnUzR3BOOXRxUHdGdUsyVHdKVmFkZ3ZFM3l2Szl4M2k1SWNjaTN3UmxWMU01eS0tSGJyN3ZkZ3NHSnFfeVFLdk9VNFJ3RTZ6MEZsUkhpZVI2QmlmRmF4S2c?oc=5",
+      "published": "2026-11-27T16:10:23+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, ESS 입찰 672MW 확보···누적 용량 국내 1위",
+      "source": "인사이트에너지뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vaXJoZHZ6NDgxck84aGNObE1xXzIyVG5HZXlzckJIbUU1Q2c5ZkR6UHVSMzNGYk9hME54MDR2T0tmbnZ6RHU4WlkyVkUwQ19oRlBwQ3c1TEx5aHJRU1N4dWdCVkhGYlXSAWtBVV95cUxQa2dVODFjcWFOekFwS1U5SmdnR3VPYVFYc3R0a2NoOFBDVXVXNkVjTWx1dVMwOWc0MHN4VWpGTDRjb1gxdm04RFpha0ZxaXFlZkJlQnJUcVR5RXJnT3ZGQ3FxSC11TkdrUTNpYw?oc=5",
+      "published": "2026-11-27T16:04:49+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "삼성SDI, ESS 수주 ‘선두 탈환’…SK온도 물량 확대",
+      "source": "시사저널",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13V19RY0pUY3U4b3djVlR1X2xBclJ0NF9xYU4tUi1sdDZ5WmlsRFdaSmdsSE1FZnQwZjVVV3E5eUFDZDlmdG1vV2VRZFBZdmdGci1qb0d6MGozeEpWZTNBZHZtMHAxUmVfMm16Smd1TWFBUlHSAXNBVV95cUxNd1dfUWNKVGN1OG93Y1ZUdV9sQXJSdDRfcWFOLVItbHQ2eVppbERXWkpnbEhNRWZ0MGY1VVdxOXlBQ2Q5ZnRtb1dlUWRQWXZnRnItam9HejBqM3hKVmUzQWR2bTBwMVJlXzJtekpndU1hQVJR?oc=5",
+      "published": "2026-11-27T15:48:20+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "동서발전, ESS 3차 중앙계약시장 입찰 672MW 확보했다",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ddko3eERGQzVkV3EtSFBVTlhuU1dkM3RTOFF6dTJCSUVNTWhnTXlJWjA0T05MQ1RpZzExdTg1NHJCTEFTWW40QTM5ZjliMFNCSDhVLXNTRlNFNVZjbmR6c2IwSGZWRGJBVmVDSlRBX0NNUQ?oc=5",
+      "published": "2026-11-27T15:43:50+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "'중국'으로 '중국' 잡는다…현대차 배터리부터 AI까지 현지화 총력전 - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV1lObHVUSXpWcTFTQU4xNEJxalRvdVFsa19HSk5BNmc2OGF1V2pOUWlDbk9NTzZvdkRMUlplODY3aWVncngwaWtmXzIzWG5GQTNnMXdVTWZmZmdyMUlrbTEtaUhxRGVBUWs4c9IBckFVX3lxTE9nUXZ3T0JUY1E5M1I3N1ZiMk5hbWVFSXFZVG8tOFlRb0E1SWUwdzRzOUlKV0RnWFFJRG9meXk1ZlkwdTVGTDItcUY4RHhOZ3djV2xtajNXN1J2T3lCNGZ1a0VDakpoUG5keWNfR2xVSDlKdw?oc=5",
+      "published": "2026-11-27T15:40:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "세방리튬배터리, LG엔솔 덕분에 ESS 공장 '풀가동'",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZnNKdGUzNnFkVmlHa19LRjJuZTFvTnNqZUJxeVY2dDRpMUNhRTMwVWF1LUxRbmtiOURjQmJKQWFXTHUwVlFCZGxFaDZ0Q1htaFdSaGVtNmlPTUp0YkRGYWszT0Nidw?oc=5",
+      "published": "2026-11-27T15:36:48+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "삼성SDI, 역대 최대 ESS 입찰서 63% 수주…SK온도 선전",
+      "source": "뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKLS15NHhuZUlFNTNOY1NIMnlXS25IRm01VUw3bG85aFQzUXpoN0o2ZHY4bW01eGlYRm5DaHZPajVoZzNLcWlvTXVaRHNFSGNNdkJDdlljYU9wbzR3cGFvag?oc=5",
+      "published": "2026-11-27T15:36:14+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "두원공과대학교, ‘경기도 중장년 일자리 캠퍼스’ 전기기능사 1기 90.9% 합격률 기록",
+      "source": "www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94X2gwQ0dHZ2dVRGszV18zMTM4RGlFVndaaF9SQUhEN05CN1JqeFJpS0I4TEZvZWtROUhWek9UMktvSHM1S1k0Q2JRTFRXdw?oc=5",
+      "published": "2026-11-27T15:28:06+09:00",
+      "topic": "career"
+    },
+    {
+      "title": "삼성SDI, 3차 ESS 입찰서 63% 확보…SK온 37%",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0UlljRDM2QWFsOFdaalRReFlLNTlYSmpfa3ltbjFEblVyd0hoZkQ0cjI0VWVWMVRpbHpWYUpJN3N2clFFZWRUYzdrcFhmUGJpYU5vUldqLXZVbnBy?oc=5",
+      "published": "2026-11-27T15:21:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "햇빛소득마을, 10곳 중 9곳 ‘조건부’… 자부담ㆍ전력망 문턱 낮춘다",
+      "source": "산업인뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oVElhWnpBVnlSdTRNT3ZneDFqdEZBNEU0cmFjZnh5XzRpTG42VjhYTGVCOGJ1YV9neTdEcEd3cGxkVEJvNXFoQVNoeS03Yk9FMDRLUkpuTExmQXVZZnh6YktGT0hjS25RaHhFdnNn?oc=5",
+      "published": "2026-11-27T15:15:05+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "현대차 '아이오닉 M', 바이트댄스 AI·CATL 배터리 얹고 中 전동화 반격 시동",
+      "source": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tb05pemxQQ01HWVktQXRjLTdTNlNMZzdnTnZ5MXlNdGJqSE5pQTBaZGJxaEU4QmhDa2wyY3gxVU12TF9PWEdvb19wU0I4MzdCeEJvSUNuOEpiYXNNSHUxdWdUcGxuSFFDeklyUFpZZlBFdw?oc=5",
+      "published": "2026-11-27T15:06:31+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "국립목포대-써팩, '해양환경·기후변화 대응 및 신재생에너지 분야' 산학협력 업무협약",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sUFVBajJUZmFVUnNSOWdyT3NzSTJYVG1IZm1MTktZWERpUjJGM0F0dkJQWkdHcjU2MUo5Qmhjb0Jickh0SXpxSnVFeDRlUQ?oc=5",
+      "published": "2026-11-27T15:05:13+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "남동발전, 평창 태양광 공동개발 본격화",
+      "source": "국토일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMnI3TkZXNzVHWnBWazNYdkozU0NXdmZjb25ndE43d0k0Q3JZQ2VveGJjSVBiLVd0dWQ2eUtab213TDNRQXpqekI1Q0k0ekZGekEycjNabzl5UERyWWE1dUFESQ?oc=5",
+      "published": "2026-11-27T15:05:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "김해시, 노후 아파트 4곳 세대별 전기설비 안전점검 완료…취약계층 무상 수리 연계",
+      "source": "한국사회복지저널",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HeFF2ekxjZnNGMlhkUmhFTGRGOGtFeUdrYU5MdHM1WkZRaEYyQnVOX2VXNVhxSWJTV2Y0NUh0RFdBZUpTN2pCcll3dDZueTZOQVhFVThlSkhUOFRRZHVjcEJxS0hiUlVSMnhr?oc=5",
+      "published": "2026-11-27T14:55:49+09:00",
+      "topic": "career"
+    },
+    {
+      "title": "대구가톨릭대 학생팀, 사용 후 배터리 에너지 회수 기술로 산업통상부 장관상 수상",
+      "source": "한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DalREd0hhRDV0ZlFmVVlvSEJUZmEtM1RFYlI4ME9lRFo2UjEyMklNWHRzeVNTTGE4dGZaWi1tdGlIZXRqZEUybkFvaExzc0lsN3AyUlZacGpEZ0VXczY2d1d6N1FOdw?oc=5",
+      "published": "2026-11-27T14:40:11+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "이노메트리 \"각형 배터리 검사 장비 수요 증가\"",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sbGxkTXJKQXdTMlVGWXpUb3J6TGZlY0pxNHFZeGJ3WWtxc3JNNWxzbk9Ca1pTeDc5RDg2a3VlUDBkXzltZHFHWFBHaUFWbVlZNFphbHZn?oc=5",
+      "published": "2026-11-27T14:32:46+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "RPS 이후 재생에너지 보급체계 재편… 정부 주도 장기계약시장 윤곽",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Q1JiNWs2bXI4NFBNSDRIaV9kN2FjcW04Q1IxQVR1eUpkMWc3NHI1RGF6NGlKdnFoTmlUMVpiejg0anU5ekZaVk9nUnZrRHJOSW1BVkNjaWJyQThVR1JhWHJOQmtDd1FmZnhYaG5ldlowUQ?oc=5",
+      "published": "2026-11-27T14:25:19+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "\"전남광주 반도체·AI 전력망 확충, 주민 협조에 달렸다\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WWlNwQTFtQTcxVV9MWDE3MzNfaUpZSVVLb1ZnWjdpaE54WUpMcnZKdk5WdlNtTE01OTFUYlNjRjVZYldqczV3bjVja1dpSHU0WldkVUY0WjQ1dXo1NDFYadIBeEFVX3lxTE1rT1lvVUZFNUdmMHpNLWwzUTVLTG5ldy1SRk1KcHBQdEgyd0dqQUNzZ2JBX2NBaHpNZDhOZ0lqa1ljVXpqdlJycVhuR2FqeHVrQTZBSGxpbGZFYk1UaklHdzNPTGhwTjR3eDI2ZUpHN0lIX2hXaU5ocg?oc=5",
+      "published": "2026-11-27T14:21:48+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "‘RPS 마지막’ 태양광 입찰 내달 공고...인센티브 늘려 현물사업자 장기계약 유도",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PeE56LWZnem9FQ215UWdsSkNpc19jeEN5UWRIUHJPdmhYdlJrT3JhNVZpLW1IXzgtNm9zTFZMd2hOLUp2eTF1Z2xYLTVCZkhLb1FDR2tQVHFIcjVKWGtOSkZEdUlmVktCZ2hIZm1aOUvSAXBBVV95cUxOT3hOei1mZ3pvRUNteVFnbEpDaXNfY3hDeVFkSFByT3ZoWHZSa09yYTVWaS1tSF84LTZvc0xWTHdoTi1KdnkxdWdsWC01QmZIS29RQ0drUFRxSHI1SlhrTkpGRHVJZlZLQmdoSGZtWjlL?oc=5",
+      "published": "2026-11-27T14:11:19+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "\"공영주차장 활용 태양광 의무 설치, 제주 세외수입 가능성\"",
+      "source": "제주의소리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KTVJVcUNscER4UHlobzItZHozZVdWVjN2d0F0Qmd5TjFldFplclFnT3dIRTNQLXNsV2k5VlpsOVhIWElFakwtY3gxMkRQY2pYQm9Wa3RwVVk4YzhtajdVMnRpZzlHeUVvMkg4?oc=5",
+      "published": "2026-11-27T14:05:42+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "김해시, 노후 공동주택 세대별 전기설비 안전점검 실시",
+      "source": "뉴스체인지",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBZkpORy1wb0FQVzRLQ25OU1p0bzlzX3Zpb19waUhGS3JFYTV1eXpjVmpmNGRDSGN3UDhUV1htbVlPQmVva1VXSUU2OFJpUXBOdGRtYVR1UQ?oc=5",
+      "published": "2026-11-27T13:28:00+09:00",
+      "topic": "career"
+    },
+    {
+      "title": "제주, 2035년 재생에너지 100% 달성 추진…탄소중립 비전 선포",
+      "source": "제주팟닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mR1JJaUppdTQxYzFMQ282aHFxeC1jVzJ3ZExPODgydDIyWWxISVJlaEVyS29BVkdQRzRWNjJxRVJnY0VJajdnNlZOMXgtRmU2T1htQ1pwd2hnQ1JUNnB4b0o5RQ?oc=5",
+      "published": "2026-11-27T13:16:12+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "삼성SDI, 정부 3차 ESS 물량 63% 확보…SK온 37%",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtcDZrWmEwUXh5eGxtUVMzbUlxbkhseUw2VThTZkFwS1pxVkFOQ0RHMFdkMk9mNVR1VGZhQ1RkNnp5UEZuSTJ6VTJwei10dw?oc=5",
+      "published": "2026-11-27T12:53:42+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "태양광 입찰시장서 국산 우대 배점 확대…가격 혜택 더 늘릴까",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zV2ZuczV0dG93R2ItUm5RTEFjbmVoR3BNSnYyaURrc0Y4amxBMlBGTFZmTVB5VVBQa3lQNWVGUWl0WVpVOXpGSlpuM1VmeTNhdWlKenYybVYzZ3M?oc=5",
+      "published": "2026-11-27T12:22:25+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "재생에너지 시장 15년 만에 개편…한전 장기계약·신규 인증서 REGO 도입",
+      "source": "임팩트온",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUDBtYllDRlJaeU4yVml1LW1xSUJQaml6OUVnMEpsclpiQnFUOHROWlU0RzA0ck9qMm1IcVhEVnoxcS1Xa1RGWU02VUZwaVZOTDNka1lDR0RqT1hsWXlSaUN3T003WFhQRFE?oc=5",
+      "published": "2026-11-27T12:17:45+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "포스코, AI 데이터센터·ESS로 철강 신시장 개척",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Wdlp4Nm56N2V1UjFOYnlWa0Z4S296amkyUnZSNE8yLWVPcXVWQjY4ZU9kYkdwMjZIUFdhdVdUcGQzQnhpeHFEQm8wQ1hOZWJMME52TDlCZm0ybnMt?oc=5",
+      "published": "2026-11-27T12:14:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "재생에너지 '전력망 선점' 막는다…낙찰 때 접속권 부여 검토",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwS3k1MXNhS1hKTzAxQUllbXVrZ25hWWJPM0tJU3lDS2RFOHRNQm1hQTNGQ3pNRTUxYi1JSmQ2SHJqSVhTMkExUDFzVzFxTGg3T2V3bWJ1OGVnMmRIQ2sxNjJB?oc=5",
+      "published": "2026-11-27T12:04:24+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "역대 최대 ‘정부 ESS’ 3차 입찰… 삼성SDI 63%·SK온 37% 수주",
+      "source": "국민일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NWG02Wk1vR0pFVC1EaXJzRFVNSnQ1T2NmcWh6LVdYT2xLdmVnUERDMTdUaWNXY2ZFdkdPZ1M2RWlMOFNjbjVYOWRjZVpqeld4ZU8xZmxlY1g?oc=5",
+      "published": "2026-11-27T11:59:16+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "내년부터 재생에너지 '20년 고정가격 계약'…태양광 연 4회·풍력 연 2회 입찰",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40cjNlOFlMWS1JWHRNbGw1YUphUXhJajdlSkxZMVR5WDBlTVQwZEdnY3JWeFUzbHBEcTlhQXUzaktscWpPbkEtLWdNTkdvUQ?oc=5",
+      "published": "2026-11-27T11:54:26+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "남동발전, 강원도 평창에 150MW급 태양광 발전단지 조성 추진",
+      "source": "파이낸셜신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aaTRlaTZDdW5ScktpbFlpNDhwN2lhS2F6dXAwTDhnaklHeFltZ2M1WWRLb3ZKMGdxTWQxejExZnJrcDA1UXBqSGVsQjF2dENtcFh0cVhFd0xvRTlDbVB6Y3F2aVJyMWhjRUMw?oc=5",
+      "published": "2026-11-27T11:27:04+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "평창군, 150MW 규모 태양광 발전 사업 추진",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5idVItdWc3cjA1UGJQTmtkaHJyNTJyZ1ZCaS1tX3lfMWZOZ0xwd0o0WnZEZHBSMkNtMHZLZndaeGFrc3p6NVRDQkI5S0UtWjhJY2VuWUtBRGp4Z3czb29OQ2RuLVRTNldMc1JZ?oc=5",
+      "published": "2026-11-27T11:26:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "호주, 태양광 2050년 최대 215GW 전망…2030 재생전력 목표 달성 난항",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oaF8yd0R4RjhoaDRiLWdVaUFTcTFRbHEwTmQ3SnBMV2tISl9oV1Q0UnIwNi1OTXJ1bzFRM1dVYXhOTXRzVk9ERGlYOXdKRDdGdkZTTzE4TTlwTGt0QVlucEVDR0NOaHozUmc?oc=5",
+      "published": "2026-11-27T11:25:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "삼성SDI, 정부 3차 ESS 입찰서 63% 수주… SK온, 37% 확보",
+      "source": "서울신문",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XdzVOWVdFVmY0dk5ubWwydl9tVHBCVWpoT0cwSDdlZ3BIV0tFbFo5Nzctak4zNU90Xy1zT0ZzS1J6Wnd3Zk5kdEo2Z0hlSjdaWGRteWZFSXZVOEY0cjctb09HS19ZV3A4akRfYkNyemRvaXVZZlF3VjhvNA?oc=5",
+      "published": "2026-11-27T11:08:10+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "2조원대 ESS 수주전…삼성SDI 과반 확보",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PeWJkQnF4ZkRYM1UzM0FRTWszb0ZXTFVGYmJxR0ZCMEdqMTBIb3FKU3h0ZUFfU0kyTVQtRFE5NDdsbVExTk50cXpSWWF3aHZhQlRVNWpBcTlnV1pHcjZROW05Y3o4UQ?oc=5",
+      "published": "2026-11-27T11:02:44+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "한국남동발전, 평창 150㎿ 태양광 추진… 수익 지역 환원",
+      "source": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WdGgwR2RTUkxLczZ5SVlDZE85T1NNVk95UGx6aWhGeTJQSDZDOWhvaHVUTUQ0WTlaWTlQZHNoMmItOVh6N0xDV2ttWHJvRFMzaWdhZnUwYzJjOHNaRkVrU1lHZEZPTlJlNlE?oc=5",
+      "published": "2026-11-27T11:00:48+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "유비즈, 차세대 산업용 로봇 배터리 기술 개발 나선다",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQYUVwTENlbHdHeHFuVjZUQ2wwenRVYnN0Y2FGOGl3V0prTk53elh4VkNMRmN0bUhTblBqS1F0UXYwdHlubWtHdXdsbF8wdWlhdlhyNFpIdVZKRkFNTEEwdG82Vnlzck4tcmZacw?oc=5",
+      "published": "2026-11-27T10:56:02+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[초점] ESS 중앙계약시장 1194MW 우선협상 대상 선정… 재생e 확대·전력망 안정화 속도",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZWxZcXNzU3Mzb1JFdVNaSlJheVJvUHBhRnpDanpicHNOa1VxVUY2OVVMTGtxV2Rxa1VTVlVHdFJNb2xhTlVoeV9MeV9fSl91UXdwM1lmay1KOUlua2Nmck5YSlEwNDY1aDNmWGVfMzFmQQ?oc=5",
+      "published": "2026-11-27T10:36:20+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "제주, 2035년 재생에너지 100% 추진…히트펌프 누적 20만 대 보급",
+      "source": "냉동공조저널",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16Tzk3TDhqZ0ZhU1JicGowLUNFQ0hIeG9HMG4tUVc3UnJQSGdXTHk2eXVpVzZtU1AySzFSeGFnbTFRanhJcndPeWxXRXhDc1ZtSl9uOWNURWt1MUxTUmJSU28tR0dxY3R4X2c?oc=5",
+      "published": "2026-11-27T10:35:32+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "태양광 설비 제조 공장서 설비 촬영하던 30대 감전돼 중상",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qWUpCTVJlNS0zYUZ2QWpDSmdvOEhSZEstZ2s3Xzd2a0JNTkEtSXdUR3ZnYmY1SmE1NW5CYUdRTXJLZFl4UHNxUWlOdVpHY2FfTjNfRG1tTXo3S3FCSG96MnMza2YyX3F1ZlN2NWFkYTJiMlgydjlV0gF3QVVfeXFMTmpZSkJNUmU1LTNhRnZBakNKZ284SFJkSy1nazdfN3ZrQk1OQS1Jd1RHdmdiZjVKYTU1bkJhR1FNcktkWXhQc3FRaU51WkdjYV9OM19EbW1NejdLcUJIb3oyczNrZjJfcXVmU3Y1YWRhMmIyWDJ2OVU?oc=5",
+      "published": "2026-11-27T10:31:28+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "AI 시대 재생에너지 확대, 전력망 보강·ESS 활용 병행해야",
+      "source": "에너지플랫폼뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCZDZaQ1N5SXkwU212NzBOMzdVZmVSM3M1dDhXWE85cDl5TGppMDR0dU5mNDJBNXFMZklsUVhHNWRqdTVTUl9ILU1Oa2JNRFFoMndjZXJpalFfZUVSeExTNEtqLTd4OXRQRnQzUNIBcEFVX3lxTE04bFNpMWhGZnB0TXlwRzhtTXVRSFVpaTdIV0g2MHNqcVRQeHdobDZwRTd0Q0RPdWMwdC1YU2JiNllaU1dodHJvbHU0bTdlcEZNNlJLQ0lXUkNTWkF0STdvVEtpVnVnbkl0TzRnclZ2NFY?oc=5",
+      "published": "2026-11-27T10:22:40+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "동서발전, 당진 스마트팜 사관학교에 태양광설비 기부",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tV1pPeWN2QWlya3FlUjBKWmlTV05yZmxpUlh2OFowa09admRaS3ZwV2VHa3BmR3dXZWUxWjNRTEwxMlJtaHVBSXZIMi05ampiT05SbWRFa0hUZVHSAWBBVV95cUxPMWl0Z1hoWjdWQVRQd01mRHpqYjh4dXpuRmVYWVRISlpXWmtHbDVyQ2h1dFVlTEtVeVV1WXNvWGNnOFVDSEJ0cXotRXVzQjNEUjZpZE9Ncl9XOUVjOEpzU18?oc=5",
+      "published": "2026-11-27T09:43:32+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "태양광 REC 현물시장 2029년 종료…전력망도 경쟁입찰 배분 검토",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPMVVMemNoRVJPanNhdHFBTU9hdHpBNHVueFZZQ3NvcU5Lb1dHQmhNdzdwUlduUmdFMEx4NVF5UFR2QlJ2RTFNZTNfelpCeW0wMUFiXw?oc=5",
+      "published": "2026-11-27T09:35:25+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "한국남동발전, 평창 150MW 태양광단지 조성 본격화",
+      "source": "인더스트리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0T1VYdjU4emxtR1lNbVRjaGNacTdrUWw1SDI1RDJFWWh6eWhOTVlKZHlCa3o3Qzl6a19fbXEwNE56Qno5b1QwTGVpOXNRSzNrZG9UZE12LWNkN1gtMDZtMGtkcmd2a2JCTE1ZU0o5OXZZQQ?oc=5",
+      "published": "2026-11-27T09:23:39+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "삼성SDI, '정부 ESS 3차전' 63% 수주…SK온 37% 확보",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRUZhR3RNU0JHMFgzR05BeDdqUWpJdUctd2NRcHJkMnZvNXZKOG5jdlFVcFF5ejhiUXZBbUs1ek5SMFdtTm16TXhjUVhzbnEzOXhTWGJR?oc=5",
+      "published": "2026-11-27T09:22:29+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "청송군, 영양변전소 조기 신설 건의…미래 전력 수요 대응 나선다",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXpqUEVTbGNWb0FsTmFnR3FVUEkyakVQY0g0cUlhZ0tQNE5uM041ekZCRDI0R19rOGpWSkJHMExkQ21Ra01iSTBhcXBVQlZNUDl3NXYtX2lTUjJET3VEOS1nQmxWcTVjSG9BUTNqbFYtQXU2WUQ1RHZiYkFreUF5eXd6aVNZSnM5ajlJ?oc=5",
+      "published": "2026-11-27T09:13:52+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길 : 네이버 블로그",
+      "source": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEpSamxSNzh4U1RTZGU0SVZCN0M3M2hNV3pxSzFsUnZobzBzdjJ2UThUbjhZRW1jemFaOHREbHduczd4ODRrQlJLakdXRnNWZ3g2eXlqeGk4bWJieFR4b2Q4OGNaMFh2QXdYQVhOVUhURE9CZURhNEt1R3AyUDE3VFhMdG14OXZWUHMzX0lrbw?oc=5",
+      "published": "2026-11-27T09:02:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "태양광 LED 기반 소화전 큐브박스 및 도로표지병 설치 운영",
+      "source": "데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KcEZCYmQ2Z1hnVDF5cUFySTlpMVE1UnFwU3lsN0o1ZlpMa0NwaE1kQ3NHSlZfQW4tMS02aFhwZTJueFBPYVVFdkZtVC1oZ09pck1EbWlCbUZzWmNqVC02NHM3VUpVZw?oc=5",
+      "published": "2026-11-27T08:44:50+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "러, 우크라 전력망 공습 격화에 확전 우려…트럼프·NATO 사무총장, 자제 촉구",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUZk1QVUxLb2VJWFpkczJQNm1TQUpHaE4zbkdlUGxTUGxkeUVzaE03WndVQnVrUzNqV2FMMk9pR2JzTWtGYllKTHFCQTc5M3c4NzZ6UUlEV0c0aUF0?oc=5",
+      "published": "2026-11-27T08:24:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "남동발전, 강원 평창에 150MW급 태양광 발전단지 조성",
+      "source": "넷제로뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15Zk5qaEU0QjZvd3F4Qkpyejk3UWdaa0tnNkQ4bHp1eWtYSnlONGhTdDZTdzZTNzdYNlB4anh6MlNtTzdkRXdiOVJmWWJXYnRwelNlUW4xX0luejNsYkxjV3ZBYjlPUzB4T0HSAW5BVV95cUxQMVVublRaTGdlSFJyVnpGRnU2V184dXN5NmMzQVBFUjd1WXFvUkJXZUR2b09tTnl4aEpEV2NVclNnSzZoUzh3MDZiTTlBZUttV1QtMTcwcnZIY2dscG1SNVVmc1RkSjBtc2RvMGpyUQ?oc=5",
+      "published": "2026-11-27T08:20:31+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "[단독] 3차 ESS 수주전, 이지스·KGP·에퀴스·SK이터닉스 ‘설욕’ 성공",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVWxRODl6dWcyamY3LXltb1Y0NHc5S1VucmtFelF2R2ZkQ0RtSXdoN0JwQWUzd3lPNnA5YjNwMFVCU0tFeUpQYnZ6TndCd21iNVc2bXdYRTRTUmJCbGY1WXpnX0U1S0ZvbGFVcdIBcEFVX3lxTE9uUzNvVkJVeDNROVQ2eWFSLVRnbmJvQlFuSWtobDlXQjl0dDFhZWotRTJnbE8zX0hldFFudTJCbHV2cmZIYk9QTzlIQ3FFOV9XM0VmaS1PR0FBdEFmQmIzRTE3YW1PMHZobmNxb1M4cFo?oc=5",
+      "published": "2026-11-27T08:11:22+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "[단독] 3차 ESS 중앙계약시장, 삼성SDI가 웃었다",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmVrTWN2NnYtWkM2YW0xQ0g5QzZNMUFxSjNzWnp1dlhDcXRudm5aZm5aSENwWm5VclJYa2N2SjlDekg1V1B6bHl5T240d0Z1aklNZXZzc0NJTFQzekw4NjdacURlalFqZmY3ZNIBcEFVX3lxTE9NRFZyNFZ0RkxDVmpvX2lSQ000UW1PakxtN3RHSy1fUHRrbTJxMVhaWG5QT2xzd3lrMXVUdmQ5VWlnRVFGX1BHbkJndTZpc2dLVk5xMGxlVTJ1eWpvZ3E4M2FhazRNZnQ4V0ZyNVdPU2g?oc=5",
+      "published": "2026-11-27T08:11:01+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "새 송전망 건설전 기존 전력망부터 효율화…연간 최대 6014억 절감",
+      "source": "에너지프로슈머",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45cHJKNUhnMUtvYVB6RWpPdlBjc3N6YkZEcGkwdnFsQ2w4eXc2LXNRNDJ0YTlRZkJyZGRnNVVtb2h6TlVjS1I3THZOU1c?oc=5",
+      "published": "2026-11-27T07:42:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "남동발전, 평창에 150MW 태양광 추진…발전수익 지역사회 환원",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNERpdk5tWGJEakd4djhOcG03azFSNTF1cnZCNVlMWlhzR1VKb3RhNVJTLWpOTXJ0aTVpQmVuUmhGZm45MGJjYndLa1FNMWZpXzhESC1QUklkMWh3d2pMN0RET1kwYTZreTBnUzJDU0xXT3hXR0cwckNQaFNuTWE5UUJRNmJJdjZNNUE?oc=5",
+      "published": "2026-11-27T07:12:39+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "경기도, 용인경전철서 배터리 화재 대비 합동훈련 실시",
+      "source": "경기도뉴스포털",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGF6Rkl3elZwT1I0WFFpNkVXYkR3OFNFVksxaU1rZTNsdmc1cGl5YlpsaDRqZ2l3bmF3R3IxYjBYWHZGTzFzZDdRWGc3aWFFVTBPNUE5cjJ4MnNaZTBNbGM4VlZkNmNRZ21iYUZnU2ROd0szR3lIbW42Sl8zWWV6WGtMZmw?oc=5",
+      "published": "2026-11-27T07:00:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "재생에너지 출력제어에⋯수십조 ‘전력망 보강 청구서’ 난제[대한민국 전기국가 2035⑫]",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94TldKank3VmZGcnRYMjdMYWpCTmhEbW02YTJGcnlYa1hCVkpLT2ZDa0dKVTlNc1k3T0thMjhJaDI4TUw5SDd2NmZtNnFvcEd3QnY2QQ?oc=5",
+      "published": "2026-11-27T05:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "태양광·풍력 목표는 높은데 보급은 왜 늦어지나 [대한민국 전기국가 2035⑪]",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QV0YyTE5IZVZuZFJVSFFCY0hOb1JvRDJLSFVnR0dEbGw1QzJUV2FKci1mTkZ2NVV2TkFQdExzNmJJanVsT2JBZkt5cVU1eEpDMlR0Tg?oc=5",
+      "published": "2026-11-27T05:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "알틸리움·마루베니, 영국산 폐배터리 핵심 원료 포스코HY클린메탈에 공급 추진",
+      "source": "초이스스탁US",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtRkh1NjRWRkJlZmVKaFA5NHJKX1F4TEN1d3VTc3E0QXREOEdlcTR2RHF0LWk1Mm42RmZBdjY0eGZlbmoxdjRnMjY2VUJ5dDFEMGRFaTI5QzRjWXo4X1BuS29n?oc=5",
+      "published": "2026-11-27T03:30:00+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "‘전력 고속도로’가 AI데이터센터 속도전 승패 좌우⋯강원, 변전소 14곳 확충 절실",
+      "source": "강원일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ENHYwWnNvbWRWZFJ4YUd4VnR0VEhnaWZVakdaS0RhZVVZV1ExZldIekhzNGRkV1BpbWxVc3RkYnZrQUYyVHp3NlZZMmxxUXlNdXJZc0c5Qml1NWs?oc=5",
+      "published": "2026-11-27T00:01:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "제주, 2035년 재생에너지 100% 달성 목표…‘탄소중립 제주’ 전략은",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BU0IwNU5IZHpZTUhxdGJCMllWQ1hWNHpOQlQ1SlpXakFtdTJpbnVlVDd4dzN4dUJrUnpPaXRBaEhFT3E1VEVHQWctaEU4cjJCV1JhbEo1bWpVS1Fmb2s4?oc=5",
+      "published": "2026-11-26T19:45:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "전국 1호 햇빛소득마을…남은 숙제는 ‘전력망’",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YOWNCQTN6TXF4NGkzVnpZYXZsR1o2SFF6MkRIMW84dk9pVFAyMENaWDktYmo2ZHpYODJHZ1lZS2lCaEpTWV8zYTVGd1VrRkxNVHkzaDVnN2FJUm8?oc=5",
+      "published": "2026-11-26T19:18:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "2035 제주 탄소중립 비전 선포…“재생에너지 100% 달성”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Mb00yNXllSWhucXc1SGpHM1hRbTFsSVhVUVQyUGhWTl9PMHFqWkRqOWdzXzhkbWhzU01NRy16RlFlRVN4YmtKZm93QzVkNUFWWVBOdjVQWTlKMHJod3BSYW04ZGpGZw?oc=5",
+      "published": "2026-11-26T19:08:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "“기존 송전망 병목 줄이면 전력시스템 운영비 연간 최대 6천억 줄일 수 있다”",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56blhqcC15YzJrQk1uQmpORFRmN0hDQ29RY0FfN2RDQVN4aExmSWNTTzVRUHA0NFZwMWMwdmI5TmN3WUJYeUtiNEsxWEV6RDR0WFF0OFk4VlZ0QTZ3QThyOVBFV3puWFJtM3B2VDUwT1JNdw?oc=5",
+      "published": "2026-11-26T18:49:02+09:00",
+      "topic": "grid"
+    },
     {
       "title": "반도체 탄소배출 80% 이상 전력서 발생…“재생에너지 조달 예측 가능성 높여야”",
       "source": "기후에너지데이터뱅크",
@@ -32,9 +1397,16 @@
       "topic": "battery"
     },
     {
+      "title": "청송군, 만성 전력포화 해소 위한 '영양변전소' 신설 한전에 공식 요청",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQaEIwWnlKRFM3TTlsVWxmQUZNUEZYa1JLVnNTME4yaGk0RGxJZ0JpNFhvMzk5YnZvbDVuZGRPMEtnTThxcVppUXhwM1RNRTRoaWpJWA?oc=5",
+      "published": "2026-11-26T17:47:00+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "제주, 2035년 재생에너지 100% 도전…태양광·풍력 5.5GW 확충",
       "source": "뉴스;트리",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaazRJaGxmUm5SaHNEM3pCMm1qVF9FSUYtdks5Sm44Rk5HWUt1WFBla1lPOHdlVmY1TjFzTVBUR1d3cThHMnhQUXo2YnMxekFtN0RobXF1bEZURWlV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzTVBNRjZBWHgwemZMcXVXckdIR19mOVJNYjRvVnR6SndDMWdGaUVrZHRYOXdEcmpVZ2FURldQcFIySFZ2WnZ1YnNFdzd5QVdiQ0NPa1p2TFVrU3o4cmVLZHpB?oc=5",
       "published": "2026-11-26T17:43:30+09:00",
       "topic": "renewable"
     },
@@ -46,11 +1418,11 @@
       "topic": "renewable"
     },
     {
-      "title": "남동발전, 평창에 150MW급 태양광 발전단지 본격 추진",
-      "source": "한국건설신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LR2E3cUt1QjU2b0xTMkttOGZvOERCdjZqa1lNLXNUYTNsTjAybDF1UWlqZndUaXJFQnJyQ1J1U3FGTDdQaVpNekkwSzg1ZUU0QTV4QXVjRk9wdjVkbFhBNEc1QWZ1amR1eTU4?oc=5",
-      "published": "2026-11-26T17:31:25+09:00",
-      "topic": "renewable"
+      "title": "윤경희 청송군수, 영양변전소 조기 신설 건의",
+      "source": "뉴데일리 대구경북",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkdzJhXzZ0ZjFPWlBlUmQxcFZINVN2ajRrRXZTN0prR2xXRXczRXVlRzJiM1hhRHkzaS1CUDQ5cHdEV0ozeWpWUVJBRzZqQTRNVlFFMlVzZG9RaG5xbThOdFJQTFByc1BucTlLNnIzdkUtZWJuMXN6UE1B0gF_QVVfeXFMTXZzVE1YQU8wcmIyOThiQlltU2didEpNcHVGd1hVVzRNZEdpaUNJMkpzNTNtdEotVnI1RzFhNG9KN3p3RVhtYXc5MHMyd0dPRmxqR1BNTjRPY2Y5bkJCV3ZvU29mYlhVem9FczUza1J3SEl1LVpKT2ZPaXZUcmF3QQ?oc=5",
+      "published": "2026-11-26T17:36:00+09:00",
+      "topic": "grid"
     },
     {
       "title": "한전, 제주서 재생에너지 활용 ‘전기예보’ 시행",
@@ -74,6 +1446,20 @@
       "topic": "battery"
     },
     {
+      "title": "[이슈] 미 중간선거가 바꿀 신재생에너지 주가…‘블루 웨이브’에 태양광·ESS 반등하나",
+      "source": "뉴스임팩트",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55bGFKN2FXNkpDem9WanFDRFZlQnhBY0MydVdiUWpfNl9zQ1Q1cXNyUFFLRkxYVHNsSDFOenZYQS1zQmlsUE1BSXduOGZ2ZXg3QkQ4WGp1LUptQnBnRzdVWU5TcFBWZjRISnpQdFEyNmdDQQ?oc=5",
+      "published": "2026-11-26T17:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "은평구시설관리공단, 한국전기공사협회 서울 서부회와 전기설비 안전 협약",
+      "source": "은평시민신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJWlhJZU5EMEFpWjV4SG14ZThnTEVKZklmdUtsMng3d1pRVUVaS0VuNDBOWjBZYXZvM3RBYmE5cFBQZXJDejZCQUdxeXZhMVV3OW5jVHFlUS04cTNOTnEwMVNfejVVMTA?oc=5",
+      "published": "2026-11-26T17:00:00+09:00",
+      "topic": "career"
+    },
+    {
       "title": "AI·반도체 시대 전력 수요 급증···재생에너지 조달 해법 모색",
       "source": "가스신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNeU1fb3FwQU9sSnBLc2FfeFBNeWcwU0dkNzRUVmE0SzMtMUotTHZzZDlnNDY3YjZybnI1M1U3bVl5cnZJU0ZkZFo1QkhwVGl3YzFTUjdPYnRIUzA2U1Z3N0Y0WGdLRk96MzNCd2NB0gFuQVVfeXFMUE15TV9vcXBBT2xKcEtzYV94UE15ZzBTR2Q3NFRWYTRLMy0xSi1MdnNkOWc0NjdiNnJucjUzVTdtWXlydklTRmRkWjVCSHBUaXdjMVNSN09idEhTMDZTVnc3RjRYZ0tGT3ozM0J3Y0E?oc=5",
@@ -81,11 +1467,11 @@
       "topic": "renewable"
     },
     {
-      "title": "제주, 2035년 재생에너지 100% 달성 목표…‘탄소중립 제주’ 전략은",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BU0IwNU5IZHpZTUhxdGJCMllWQ1hWNHpOQlQ1SlpXakFtdTJpbnVlVDd4dzN4dUJrUnpPaXRBaEhFT3E1VEVHQWctaEU4cjJCV1JhbEo1bWpVS1Fmb2s4?oc=5",
-      "published": "2026-11-26T16:40:00+09:00",
-      "topic": "renewable"
+      "title": "청송군, 한전에 영양변전소 조기 건설 요청",
+      "source": "경북일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FV2NuUWhjbmNTZ2gxcDJaWmRPZWxxT0VUeWpSTjYzazhVSkNILTJJSmJyUzE2RGV3akEtSzR3QkNucm1LN0NtM0pMRTBKRWE5MkFId2dsYTJfTVNxVXVwUWtRRC1rUTFJSlVSbWpCaw?oc=5",
+      "published": "2026-11-26T16:47:45+09:00",
+      "topic": "grid"
     },
     {
       "title": "5000만 원대 전기차를 2000만 원대에 산다?…배터리값 빼고 차체만 구매하는 '반값 전기차' 추진",
@@ -130,6 +1516,13 @@
       "topic": "battery"
     },
     {
+      "title": "기후부·전력거래소, 3차 ESS 중앙계약시장 우선협상자 14곳 선정",
+      "source": "산경e뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGT09sOVluSWpqVUtHemNNT2ZCSUFfU0RVcm55WnZkWnBJcUMxYnB0ZGUtQk5XY3gtNHVkbFZoSVEwclJHQnYxYTBBekozd1pHa2pKSDd0cUp4NTMyMjhJVUFIcmZ2QjA?oc=5",
+      "published": "2026-11-26T16:10:00+09:00",
+      "topic": "battery"
+    },
+    {
       "title": "윤경희 청송군수, 한전 사장에 영양변전소 신설 건의",
       "source": "천지일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95NTkxeEdyOFlfWm9qeGZfX3VZQlNYRF9PZ3BnOTNZSGFwTV9fcUdKTUJTUWgzUXYwOTRaN2p3dDRFSTZuMTdqbHF5OE1jeFp3bmhWeF83anN1ZUxmaDl5N1l3V19Gc3hqRVE?oc=5",
@@ -165,7 +1558,7 @@
       "topic": "renewable"
     },
     {
-      "title": "2035년 제주 전력 재생에너지 비중 ‘100%’ 목표",
+      "title": "2035년 제주, 전력 재생에너지 비중 ‘100%’ 새 길 연다",
       "source": "제주의소리",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtc3RKV0d4d1RaQ2JlbWRpN0Z4WER0d2g4SFVSdUgzYXFrMjdyUVhOYjVnYWw4UVFaRFFUazZyTld4RFNwRVdyQ0tmcGNoVjFicUR6UHhuVDIzTUswbzk0UUNCR1lGOUpMNWRV?oc=5",
       "published": "2026-11-26T15:44:37+09:00",
@@ -212,13 +1605,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3F6bG1UdjQ5cVQ1c0g3bTNkbUhuaFUtUy03ZmxMRVhYRENGV3V5ZHNjMXU2SllCaHJ5T2UwNWFMOVpqNWhnS2gtQ0xUU29DWnZFaE1vdEdjTnBMVEhkRmdadklnLUtUNVlPN1YyUzQ2OEhwZHkwQzRXQUYxZ0ZqdkVjTExmbWM?oc=5",
       "published": "2026-11-26T15:21:00+09:00",
       "topic": "battery"
-    },
-    {
-      "title": "[In터뷰] 기후부 윤정원 재생에너지정책과장, “RPS 개편, 재생에너지 보급체계의 근본적인 전환”",
-      "source": "인더스트리뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IcEtXb2V3MWFoNlVlY0Q2SEFRRzN2c3N2bWF1NHpwT1lKV3Qwd19CdkoyWk8xSFVXM01BVlRyUngxVUtpNmZUNXhfdlRoTkFOTnk4X2RaV1R0eDZKLWlvRm16UU1qQUpkSHU1THZDaGd2dw?oc=5",
-      "published": "2026-11-26T15:13:27+09:00",
-      "topic": "renewable"
     },
     {
       "title": "재생에너지 잉여전력 \"출력제어보다 AIDC와 철강산업에 활용해야\"",
@@ -326,17 +1712,17 @@
       "topic": "battery"
     },
     {
+      "title": "제주, 2035년 재생에너지 100% 도전…전력시장까지 바꾼다",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbmJSWW5IR0JsR3pUazZxOXFfeUVQRDhZU3cxYWk2YkRLQ3NPbkZfVlAxTGZsUVVFN25OOURDeXVmSGRsX0ZYOXpRTk9fbTZSaS1BdkdYQ0UtLWlHZE5hLW0xNERIYjEtQW9fN3FuZXLSAXBBVV95cUxPMG5iUlluSEdCbEd6VGs2cTlxX3lFUEQ4WVN3MWFpNmJES0NzT25GX1ZQMUxmbFFVRTduTjlEQ3l1ZkhkbF9GWDl6UU5PX202UmktQXZHWENFLS1pR2ROYS1tMTRESGIxLUFvXzdxbmVy?oc=5",
+      "published": "2026-11-26T14:00:58+09:00",
+      "topic": "renewable"
+    },
+    {
       "title": "동서발전, '스마트팜 사관학교'에 태양광 발전설비 지원",
       "source": "에너지데일리",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YUC1vMG1oV3FXa1BUT0FNRmFaVFVIMVNaMEYwZVhuRnpXRXRuRU9xVkNCN3hVNVpBVG1LckFLa212UHV6NUFDT2VWeXFlVWJBWHVaX0ZFNGpVa0NESDlSQlprb1RweHlWaHdCZHRMMEFoZw?oc=5",
       "published": "2026-11-26T14:00:47+09:00",
-      "topic": "renewable"
-    },
-    {
-      "title": "제주, 2035년 재생에너지 100% 도전…전력시장까지 바꾼다",
-      "source": "전기신문",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375328",
-      "published": "2026-11-26T14:00:00+09:00",
       "topic": "renewable"
     },
     {
@@ -389,13 +1775,6 @@
       "topic": "grid"
     },
     {
-      "title": "윤경희 청송군수, 영양변전소 조기 신설 건의",
-      "source": "경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iWjkxcExJZzA2MHhTTERFQkszQ1ladHAxbWpFSWpFYWN3dVZZSmRvbnRHWS1uM3ExSWtMTHFpYjlHSHdvMTlVcHBmcDNFZV9FSnd4dXJncE9YZw?oc=5",
-      "published": "2026-11-26T12:58:00+09:00",
-      "topic": "grid"
-    },
-    {
       "title": "윤경희 청송군수, 한전사장에 영양변전소 조속 신설 건의",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OY1EzazVrMW15RVA0QzdHcVExdlk4NjdyelZFVWxPNkp5SVhTRVduZFV3ZG9Bb1N0YXZYNUdYMnlZQTJyNndCQzYzRWI0VExsQTJyZjlQdk1JUDN1?oc=5",
@@ -421,20 +1800,6 @@
       "source": "파인드비",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14RG9Zd0d3cG56c25mWnVVUW1xWm4xdmhpc21sb1d2aGRWTnBSVEhsNEN1OTZWN1poVW9MT1dXeElBOFlHaVkwWUYwVTRVYWlzNEpmMHNzcGVmWHRId0Vkb0ZiSGJHZFnSAWpBVV95cUxOZkZQUnp0R2taLU9UVUkxTEtobWo2UlctZXZWMXhWVF9jaDNYQVcxQTJiQXV4VU80UkZyYV9JcW1aLWRYcm1qS2l3SUdIeWZTOHpDVGJsbmloSWxiOXc1TUFabXJRcTIybEdR?oc=5",
       "published": "2026-11-26T12:25:00+09:00",
-      "topic": "renewable"
-    },
-    {
-      "title": "[태양광 시장조사] RPS 폐지 앞둔 태양광 업계, 기대보다 우려… ‘계약가격·수익성’ 최대 변수",
-      "source": "인더스트리뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WbHRFNXJtOWtPck90V3BUcjNROWl0R3VDVGdJT1hmdTFoSHNjMGhvTTY1ZlJtcjFaTU9ZSXNpRVo4UlhuWC1BR2xiaXQzdHAtVmJFNTVXWllEYU85U3k5X3dSajFnZWw3b0RHSnlNcklkUQ?oc=5",
-      "published": "2026-11-26T12:12:57+09:00",
-      "topic": "renewable"
-    },
-    {
-      "title": "[스페셜리포트] RPS 시대의 종언… 새로운 경쟁 질서 마주한 태양광",
-      "source": "인더스트리뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUXZVenlzZE5TVkQyX1lERXVzclpZRmFvUEotRGNrSU1qSkRCR1dsS1ZSYW0xRDFBQ0JBbzlaS1NNbFZXdnpoLTkzU09vTmgxRDhkdTB0RXpMOHNUZTY2S19Ya2ZmMmZQelNBSjNySjhFUQ?oc=5",
-      "published": "2026-11-26T12:07:50+09:00",
       "topic": "renewable"
     },
     {
@@ -468,8 +1833,15 @@
     {
       "title": "정부, 5극 3특 중심 국토공간 재편…광역 전력망 확충 추진",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNUGd0TVdVRjRicTdLcG56ejJndm14dEs5ZW56TF8zd0JSaDZGajlkdVNndkJaNEJwS0pzYnJsYW9wZzhkOUUwdERJXzh2b3VXaENOYjdkc0VZdUpoQzY0cdIBYEFVX3lxTFBNUGd0TVdVRjRicTdLcG56ejJndm14dEs5ZW56TF8zd0JSaDZGajlkdVNndkJaNEJwS0pzYnJsYW9wZzhkOUUwdERJXzh2b3VXaENOYjdkc0VZdUpoQzY0cQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FODZTZG51Z3NXNS1yXzFTRGhjRUsyTFo5YUNzWjVyQThhOWR6UWJlQzM5VzkxaF9aMzJyRnktdXQ5ellFM2pTVHRodVVHT2d3TGFUWl9jSEI5VFXSAWBBVV95cUxQTVBndE1XVUY0YnE3S3BuenoyZ3ZteHRLOWVuekxfM3dCUmg2Rmo5ZHVTZ3ZCWjRCcEtKc2JybGFvcGc4ZDlFMHRESV84dm91V2hDTmI3ZHNFWXVKaEM2NHE?oc=5",
       "published": "2026-11-26T11:00:01+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "한전, 송전철탑 40% 감축 추진…기존 선로 활용",
+      "source": "www.dt.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OX29VRC0xN21wUUpoNUJkMXo3N3pXeTNhOWN2RWRpR3QtUVZzZnFHcDNxWjhfVjd3bWFkdEhNR29zTk5qekJ6MHc2RGpEdw?oc=5",
+      "published": "2026-11-26T10:50:48+09:00",
       "topic": "grid"
     },
     {
@@ -552,7 +1924,7 @@
     {
       "title": "제일일렉트릭, 12년 연속 품질경쟁력우수기업…스마트 배전 신뢰성 입증",
       "source": "전기신문",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375311",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ma0swejI1ejZ0bGQyLVMwaERQVXNNMHRZSUU4S0dxNTcwaHBRVHIyVXl0Ry1tMkI4cnBDcUxZemw2V2NwN0V4TVRuUTkxc1lxeFJzWWswMjhmX29DT0NDUU5KLXJJdTZtY0JyV9IBcEFVX3lxTFB1c25TLVd0U2ROU2JURlJSV1JUNlpjZHhsb2Q1b05DcFh2Y3U5Zk1YbXdkWE9RS3FIaFVNMnZ6TUZmWWlRejd2WUpfdUhMOVlfNV9NNG41c0o4Sl83QVh3ZmpyUFNOZDhOdUZXeFVfMWo?oc=5",
       "published": "2026-11-26T09:57:05+09:00",
       "topic": "grid"
     },
@@ -823,6 +2195,13 @@
       "topic": "grid"
     },
     {
+      "title": "LS일렉트릭, 'AI 전력망 중추' 차세대 반도체 변압기 美 특허 확보",
+      "source": "한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nZ2JTOWN3ZDZqLXVwdnc1UU5KcUFMR2dTUHN0R3h0bzZZTTRoVmlQMGhEWEJPOTBiUTktQmJsZHVBNDlfZlhQb2NjUVJjRkVWXzA2MTZfRFd5NzNKMHJSVVlBR21UUlc4VHpr?oc=5",
+      "published": "2026-11-25T17:58:00+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "서부발전, 재생에너지 보급 공로 산업포장",
       "source": "전기저널",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52NHNMOEhqTVJNQm5zaVZKVlVNMGdKbjJJMUZBWUFtRHJjcVM5VlNyRzRFWk5rSkF0Z213N1lGbVYtcGluWHhsaHVmYmFzdUdwOEMxUHRBT1ZwbURJdnBCcjR3?oc=5",
@@ -851,6 +2230,13 @@
       "topic": "battery"
     },
     {
+      "title": "[IB토마토](배터리 재활용 청구서)①미·EU 원료 빗장…K배터리 이중고",
+      "source": "뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBabFp5bWx4U0dDWjBld29tdFQwWFZmYTJ0bjF3cktxaFF6TExEcXNuMWVDMERuOG1qQmdWM3lGVExuTm1kcnBVUElSNVAxOXMzNmJLSTBpUGNLcGQxel8tOA?oc=5",
+      "published": "2026-11-25T17:33:00+09:00",
+      "topic": "battery"
+    },
+    {
       "title": "동화일렉트로라이트, 북미서 신규 배터리 고객사 확보",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZbGw3Ulp2NHpMSDFxaXZzLUdiNWxCMG5NNlRhS283bGs5dzE2YzdMM00tYVpBY095SEU1bHFtaUFfZjJiX3J1b0lFcXYtWmk0RmVJaDNwc3BsU1E0OFdXN1l3cUdEZw?oc=5",
@@ -870,6 +2256,27 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DS1hyQVBPbjlRS2V2S3E2ZWlxNXZ0Wktkam1MRnFURHQ5eGNid1hQTURVSnFwNDRjUlEweElXOVhXZkxVaFV6RUFmQjlFZUpYUER1TjdBaVJQTEU?oc=5",
       "published": "2026-11-25T17:17:04+09:00",
       "topic": "battery"
+    },
+    {
+      "title": "ESS 중앙계약시장 57% 확보...호남 전력계통 안정화 기대",
+      "source": "수소신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GMkFNUm9tSloxTjhfdmhiaXVka0hWZTNVV0l3RW0teGN2ZlA1MktTSjJrZlc1MDNYS2pHdlpIa0JvdnJqYXVuTVVhclphNmx4V1BaZjFCODNNRkcxQ09SNkNyZnQ0dEpxZ21jVHB1RU_SAXRBVV95cUxOOWcybkZSd3d0NVBKUHBOWEVKUFl3ZGktUEhLLW8xd3YtbEpCYWdTUTN5MVJOTXkwMUtXSGRmUEIxTGlna0xrd25oc3lremRzbm5weG1hM3BTUUlkejhNQjlCWXBod1F2TzJCZzcwNXlvUFlQcA?oc=5",
+      "published": "2026-11-25T17:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "재생에너지 확대 대응…충남 논산에 96MW ESS 구축",
+      "source": "수소신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PN1J0V3Y5dnJlM2RlOGtIZHM1dDI3ZkJjSndkMFNvTUYtWHlvX2FwUTdBenR3T0FSX19VcUt1a1V5WE1nYWxRZGpaWTV5eUVvSWV3amd2MTJFMWtGajJtSW9EcDU5LUJlTk40V1BlYUnSAXRBVV95cUxQdlJOYlI3ZkU1aHVUR3I0dloxdzdEYWJjWDdsNEpZVWRNWm5DX29CY0hNZzlZc1FBRzBhUXo3czVQcEtsY1dqRlk4U3ZuWV9CQnRzNk4zSGpUdTZ2XzVHRUVDZkNINm5vTDZENzNUUUtMYmlZQg?oc=5",
+      "published": "2026-11-25T17:00:00+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "베트남, 전력망 확충 위해 2050년까지 9430억달러 투입한다",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Mem9WRjh5NTJjWnIxamgzMU5Ma0VVYVdBdXlzelZGQnZhV2k2RGlHbTNtUF8zdzdXQnp6dHNlb0RTWWZxMkVCeGkxSkp5LWk5NEtDOENrbU1SZw?oc=5",
+      "published": "2026-11-25T16:52:16+09:00",
+      "topic": "grid"
     },
     {
       "title": "강원도, 전력계통 해소방안 간담회 개최",
@@ -932,6 +2339,13 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMYjk2eU85bC1tdXJJMjRXc0tuMDMwVVNzRUFlRk5wNmMwNGFhcHg2aWwtb3JnRmxxOWFZUXd1V3d1dHJhc2licW9sZ2VIMUNrRzNtRDhQaEZ1UmPSAWBBVV95cUxONEM3M0l4TU9MQzNEZzU5ZERPVThfQXozNy01WDdaTEE3Yk5Udi1nWng0WjVWd0NIZWdJeFM2b0kzajN1OE5mbFdnRHBNVGVrbkxoN3g5S2MzeGE5QWhyamw?oc=5",
       "published": "2026-11-25T15:26:45+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "하남시 감일지구 동서울변환소 결국 합의…막혔던 전력망 '숨통'",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aems5NWNsaFBnSVhUZGFIQ0pIUFpvZ2ZmNmRxTlBSeEVGejdUa2hMVWpZOFloYkh0Y3V3WWJpSURWSXo2R19BMktVY19xRHNxRVRyV2x4YW1YZ1l3?oc=5",
+      "published": "2026-11-25T15:12:00+09:00",
       "topic": "grid"
     },
     {
@@ -1145,6 +2559,13 @@
       "topic": "battery"
     },
     {
+      "title": "수도·전력망까지 노리는 해커들…AI가 낮춘 사이버 공격 문턱",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5VlJZOFNNTy1jNDZjZ2tlS1BTU2ZnRU5DTWs3VEhFM0R0RldOZU5keUtPQUhrOTM3NTVZTGszUVBHai1Fcy0tRklVVmNNMk13NENLc0dSUWZ6NXhfa0tzdGZUZlk0MmlCZklfQlhRQmppeXM?oc=5",
+      "published": "2026-11-25T10:43:52+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "티로보틱스, 북미 ESS 수주 확대에 휴머노이드까지…내년 흑자전환 전망",
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzY2o4d3NCWlM3YW1jRGVwUWlDc1B2bjFLRE4wWVowVXNCdkxwVVhzNHRvT29nWHViU0QybE1ISDVDOWNLODlkbjRQdEJTeldfOTktWWRjaVVmMHJPb1RaTVdKalF5QURk?oc=5",
@@ -1175,7 +2596,7 @@
     {
       "title": "평창군, 150㎿ 태양광발전단지 조성…군민 소득 환원 추진",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcEZGcmF0YkRQa1JrWHRqOWlFUEVVMm9Ec1NERkQ2S21Gak1uMzFBNjN0VWF3MkZaTVZBWkVxTWlBai1nRGY4SmtubzltQnR0NHZzYzBsSnRwM0s0UHlxMtIBYEFVX3lxTFBfcEZGcmF0YkRQa1JrWHRqOWlFUEVVMm9Ec1NERkQ2S21Gak1uMzFBNjN0VWF3MkZaTVZBWkVxTWlBai1nRGY4SmtubzltQnR0NHZzYzBsSnRwM0s0UHlxMg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYmpNUV9SOGlwNVlEZFA4OGE4WVpONl92OFpNYmhxNG9JSGExVmNiQ2U3RllBLWQ1Y0FDd1E4aThLQ0x2WWhISlBvZGpNVlUxd3RNc29rQU1qS1nSAWBBVV95cUxQX3BGRnJhdGJEUGtSa1h0ajlpRVBFVTJvRHNTREZENkttRmpNbjMxQTYzdFVhdzJGWk1WQVpFcU1pQWotZ0RmOEprbm85bUJ0dDR2c2MwbEp0cDNLNFB5cTI?oc=5",
       "published": "2026-11-25T09:56:46+09:00",
       "topic": "renewable"
     },
@@ -1268,13 +2689,6 @@
       "source": "https://www.2news.co.kr/",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QSEItZG93U0Q3QWt3dGRCamZKS2lRMmNVTWxDUWRzam5QUUtMUGVlOHpJNUlfSm11SENGa2pKQnd2MUtNQmR1VkY3TTk5VTd2OFVjRHlkMl9aVUlwWEdnTmhoekN2a0ZR?oc=5",
       "published": "2026-11-25T07:26:47+09:00",
-      "topic": "renewable"
-    },
-    {
-      "title": "에너지 인허가 개편안 美상원 통과에 태양광·ESS 수혜 가속화 - 머니투데이",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidk5XSGc1ZDBVQXFBYW5DeTBndUdJNzFVRkgxTjJUQVNhNFN4T1JCRWlzRUhRS1hLbE1QRm1aQ19HT3EtRGxDb2RWc2RuMXB5Zm5PX2VVYy1LSElqUlBmaGU1MDJaVkNaSDQ2UtIBckFVX3lxTFA5VUJpNGU2Y0IzVld1cHM1bXA0RTVxNWRrLWVBOVhWaFlBNExLVHFISl9KVkRiMGJrR0dKVHZTdmcxUHNSaW9FMm5xcnJDOThJYmxhTGdSY0VNSjNUZmx4RGJGSVVvOXRtcERFSzFXd3lhdw?oc=5",
-      "published": "2026-11-25T07:16:07+09:00",
       "topic": "renewable"
     },
     {
@@ -1397,13 +2811,6 @@
       "topic": "renewable"
     },
     {
-      "title": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중",
-      "source": "대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJHQ1JGZVdpZ0RzQUpUN0Z5OVFsdHFhWklFM0pDbDNOOFIzQ3FMLWkyY29Ib2dGR3pSTmRTLWFERzhESWZkcFdoOVhMMWZpREVTY2NmMkFhVWtCblBLS244VUN6TkpEUWkyU01OUlo2ekFIVzZ0ZFZUOF9UMWdFRlNUSHpmaTZrNkJJ?oc=5",
-      "published": "2026-11-24T20:06:44+09:00",
-      "topic": "grid"
-    },
-    {
       "title": "태양광 이격거리 없앴더니, 가림막·진입로 옥죄기…규제 역주행",
       "source": "파인드비",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CVV92aVUxU01qbVN6NmNzal9JZG80ZmYweGU1eWZ6c0NhVlg0UEZ3OGltNTFpZXFVUl96ZFIyNTU2MFpOZXRhYy0zV2t1dnNiY0tqZzhEVUN1VEJIa1QwMVNXek0yd9IBakFVX3lxTE90TkhNUXdqWThqSXlVbVdPYjJqSHFzYmNadEI0UHpOMTRrdjFtODRVR1RqbW1tN01penhOSlVoVU4zNW1PbnUwWi02RWR6MmVsMVUtUFh1VExDbklZMG81Nm1RNEJXZ29XYlE?oc=5",
@@ -1474,6 +2881,13 @@
       "topic": "battery"
     },
     {
+      "title": "동서발전, 울산시와 ‘인공지능 시대 전력망 대응’··· 공공이 앞장서 푼다",
+      "source": "일렉트릭파워",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JOWc3SURzeWRkcEcwS2xVcGhOZ1AzRkhfcEZnR2NaNDZKaFprRGtkNTBiRnhNZUNyUTdXN2RFTlJrTkhySTNadWh6VGN2X29KSkZMNTFLcTdzUFJoeUo3MTAzVWE2UQ?oc=5",
+      "published": "2026-11-24T16:52:00+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "태양광 패널 배선 작업하던 60대 노동자 추락사",
       "source": "세이프타임즈",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PaEZSVWNlUXctcUpWUERUQzNJOThLQVJsaG1CRWd0YUo4bkp5R1dXNU1EQXFOcVJpUjVqRHV3U05FaU5TSjVFS1RVMk9NMGVTaGwzVWxud0Y3X0pueWxXcXl2UGY2QjhDbG00OFRXUdIBc0FVX3lxTE4wdzNuV19xajc2aWJRVHF4d3FrTEZzY0ZSMV9fa0hXVW5IcGRZZFk5cDM5V1NaS1JPb0FHdzdaTkZfZmhKekc4Z1FrY2Z2LXdVU0VBVGlNc3JOMWk5RjJaUHpxS2pXc0pYSXkwTUdGb3pkV3M?oc=5",
@@ -1516,6 +2930,20 @@
       "topic": "grid"
     },
     {
+      "title": "이격거리 없애니 진입로·면적 옥죄기…태양광 인허가는 여전히 ‘규제 역주행’",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83dWZQVTAxS0hFT1JNN0JYclNIZUw5T1hjUlBrR2J3VkJHMnc1Sl9pa2FucVJrQ0dVTURMQl9IMTh3Q0FuWFJQZUpSZXc2eEdQRXBHWGktUElJZ1ROYzMxNk1rZGlmQ2hGNExkZ9IBcEFVX3lxTFB5amhiWUpKTnF5UlRwcUVUelBwTXRTQjVsZm83dDg2U29OcTlxSk5jdzgtSXpWT2FxSGo0RzdUalA4OUd3MUJuTlpmRk1tOHk2M1FjOXQ2TjZNdk92bnJsUm1VY00zbjYxQ0tqNkY2WVY?oc=5",
+      "published": "2026-11-24T13:55:27+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "태양광발전 수익금으로 마을공동체에 활력",
+      "source": "농민신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jS2twZEVkaXR4cTI1OWZNS1hkYV9RcUJ1YXhtWjVicjhIejFxeGpNVmFLcWtJRzJyWWhjQkFNdDdZYmIxQW94U2xGRnRzZDR0NjBtT3J4WEdwZw?oc=5",
+      "published": "2026-11-24T13:51:00+09:00",
+      "topic": "renewable"
+    },
+    {
       "title": "전력망 속 초강력 온실가스 SF₆ 잡는다…글로벌 감축서약, 한국에도 기회",
       "source": "ESG경제",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoamMyb1BqVFRwcElJclFxdTZjM1VaOEpnUWpiakZ5NEJjLUNxVEdxdFYwcHY2VTBPVVVIaFNUSGwxNHRZLU55NG1DU1ZKS0NxTmxod3RtSDR6V3Z5YzdUZ0FvLUg0eEhXSFM0OQ?oc=5",
@@ -1551,6 +2979,20 @@
       "topic": "grid"
     },
     {
+      "title": "배터리 공급 영향은…민주콩고, 코발트 다시 무기한 수출금지",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Wb2JLZHdsVV85YmJoaTRIaFI3bVZoMGhRRzZGc2xScF9udHQxMmswdnI5WmRKTUNlTFB2MmxvU3ZRc1VyamNfd0tYdmNDWjh4Y0JCWWppWDBNejDSAWBBVV95cUxPQ2J0S0xITDdtSC1WUXBFeFF2bmFqZnhpQ29DSVhZWk1TSUFhVDRqOGN2V0psU1F1QldMaV9uUm5nUFpNUVJmYkpBbkU1Tm0yWW1HWV9YRm5oUXdMalVPcTQ?oc=5",
+      "published": "2026-11-24T09:28:44+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "전력거래소, 전력망 지키는 8개 협력사와 머리 맞대",
+      "source": "MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZNnprU29WNFdCRUFZQW0yT1dKS1VHUXNVTkhOS3ZhTVRUbzVuNnBLcTNlNWx3M2FlVEhZUEV2cFJIYl9Fc3FyemozR1pqQ2h2Y29PdzR4SHNvb2RIb2Uw?oc=5",
+      "published": "2026-11-24T09:04:00+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "(김형중의 전기에너지 이야기) 작은 전력망이 모여 큰 전력망을 강하게 한다",
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wZ0tJQ0Z2ZmppQjlaNkxyUnFsdUpTUmlFd1AzSFl5cnRtLWU5bDdxRm5tbjRUbjUyQVhTUk5KQUdzUFZrVjJqUlg5VHVMVzNoeVB0WkpCVFU4SjNldUhhYUROZC1ERnpVbDFCWlQ2aFTSAXBBVV95cUxNcGdLSUNGdmZqaUI5WjZMclJxbHVKU1JpRXdQM0hZeXJ0bS1lOWw3cUZubW40VG41MkFYU1JOSkFHc1BWa1YyalJYOVR1TFczaHlQdFpKQlRVOEozZXVIYWFETmQtREZ6VWwxQlpUNmhU?oc=5",
@@ -1560,9 +3002,23 @@
     {
       "title": "(수요광장)ESS, 이젠 국가전력망의 핵심인프라다",
       "source": "전기신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkLUEweV96NE9iOVFScnhZR2pSZnJwVThWV2gzS3lFaTYzYzhfN0xENDBxOVFFbHA3T1dnbGs0anR3Y0tfem43enhrRVZfZlUyNFIweV9hRUtLSlp4Ml9ESDQ3NWppQk5kTk1xOFBwZkjSAXBBVV95cUxQZC1BMHlfejRPYjlRUnJ4WUdqUmZycFU4VldoM0t5RWk2M2M4XzdMRDQwcTlRRWxwN09XZ2xrNGp0d2NLX3puN3p4a0VWX2ZVMjRSMHlfYUVLS0paeDJfREg0NzVqaUJOZE5NcThQcGZI?oc=5",
-      "published": "2026-11-24T09:03:57+09:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TLWtVM3hkX3BKdmg4UjJtTHgyaHQzUUVQT25FXzY2U01NR29BbmxBZXJ1clZkVkJteDVCenRVT2hhdVpjZXl1V2xqNnNUT0sya1ZiZl8tMUtDYjZxQzFyamN4RU44QWR0dmN6cNIBcEFVX3lxTFBkLUEweV96NE9iOVFScnhZR2pSZnJwVThWV2gzS3lFaTYzYzhfN0xENDBxOVFFbHA3T1dnbGs0anR3Y0tfem43enhrRVZfZlUyNFIweV9hRUtLSlp4Ml9ESDQ3NWppQk5kTk1xOFBwZkg?oc=5",
+      "published": "2026-11-24T08:59:13+09:00",
       "topic": "grid"
+    },
+    {
+      "title": "韓 풍력발전 ‘거센 바람’… 2040년 26배 이상 커진다",
+      "source": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00Zk5XdnRDNzFWNUZ5M29DaWRQcTR0c1RWakF1NndVeVdzZUIySTVjTHE1cWgzb0JZMUpUTlFJMnBxOEZpOXBqWUY4Wng5WXowQy1GVkllMkdRaC03TlRBMFY5ZnlSZXhaX1ZiY014bGZXZU0?oc=5",
+      "published": "2026-11-24T06:00:29+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "에너지 인허가 개편안 美상원 통과에 태양광·ESS 수혜 가속화 - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBidk5XSGc1ZDBVQXFBYW5DeTBndUdJNzFVRkgxTjJUQVNhNFN4T1JCRWlzRUhRS1hLbE1QRm1aQ19HT3EtRGxDb2RWc2RuMXB5Zm5PX2VVYy1LSElqUlBmaGU1MDJaVkNaSDQ2UtIBckFVX3lxTFA5VUJpNGU2Y0IzVld1cHM1bXA0RTVxNWRrLWVBOVhWaFlBNExLVHFISl9KVkRiMGJrR0dKVHZTdmcxUHNSaW9FMm5xcnJDOThJYmxhTGdSY0VNSjNUZmx4RGJGSVVvOXRtcERFSzFXd3lhdw?oc=5",
+      "published": "2026-11-24T05:20:00+09:00",
+      "topic": "renewable"
     },
     {
       "title": "LS전선, 美 뉴욕 7000억원 전력망 사업 본격화··· 실적 성장세 지속",
@@ -1572,11 +3028,39 @@
       "topic": "grid"
     },
     {
+      "title": "꿀벌 사라지고 농지는 쓰레기밭…주민 내쫓는 태양광 사업",
+      "source": "강원도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zVk84dWtwTjVDcUxQNEVrZnRrV2w2QWJFNjJwbTJfZTVuWVZySXhOUy1NOEFybE94QUtYU0FUek8xWFZnbGJTVWIxUWZZbWx2SEstQ05OZ0Q1eDF4cWUzMzdUazRnYmM?oc=5",
+      "published": "2026-11-24T00:02:01+09:00",
+      "topic": "renewable"
+    },
+    {
+      "title": "LS전선, 美 뉴욕 전력망 7000억 수주…역대 최대 대미 수출 본격화",
+      "source": "Daum",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Fd1ptaENPZEMycDJST0NRd3FpS2pERGxQZ0pGdWVaNk1uSVZVdzV1WUNRamhXMlMtN2VqNkJweC0wbXZZcmc?oc=5",
+      "published": "2026-11-23T19:34:44+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "창원 내서농산물시장, 전기설비 안전점검",
       "source": "경남연합일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSNkpNZ0lpOGRQRW5NcFRtTEVXeTZLZ0RGRW1zT243SmwwRVZ5c0wxYW5mRW1IT29SYkJDVVhNVGZFcWZOSVgxTUZReGpmU1d0aHJyWE5FWFU5enZNTGw5U2VUZVgwN19vaThv0gFvQVVfeXFMUDFjZmIyRkJEZlpHVG1fU2V0QnRvRGFmaUZvYkVMRDkxNndrUGhIcklSYnBKUGp5WHM5STJSNVB2TzAtVzhGWHd0VHBYandHcldhWlV5RnlkZXVCSHluZmh3WXhXNlNFQmprMGVaemVJ?oc=5",
       "published": "2026-11-23T18:10:34+09:00",
       "topic": "career"
+    },
+    {
+      "title": "中 배터리 장비 도입 어려워진다…수출통제 반사이익에 촉각",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QejNIWHB3M0RWYWl4R251Tkstck9LNVdjOFVqckFSZmpJSXpkbHduU2w4a3JVQ0pjbk5RdVRUc0NHZWVQNlZLeDVyUGFXSWxIOExHLThkNnh1eFhXXzk4V25xQjJRZw?oc=5",
+      "published": "2026-11-23T17:06:34+09:00",
+      "topic": "battery"
+    },
+    {
+      "title": "AI 데이터센터부터 ESS까지…포스코, AX·GX 이끌 미래소재 영토 확장",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3anQxT0VUVE9LOFQ4dmFsUGlRRTZnWkhYcm5teGd5Q3JPTVZWSnZkNTBYSEhRblJ1ZGc3NUhERGhHcTcxczVXQTl4YTFzdEdaLUgwUVFpZXJ5TldJcnZnbjlCaGE2LTQ0MlJ3MHdrdU4?oc=5",
+      "published": "2026-11-23T16:36:53+09:00",
+      "topic": "battery"
     },
     {
       "title": "미 상원, 데이터센터 전력망 증설비 부담 법안 통과…철수해도 비용 책임",
@@ -1595,7 +3079,7 @@
     {
       "title": "LS일렉트릭 송·배전 수주잔고 7조 육박…AI 투자 둔화는 '변수' - 머니투데이",
       "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2WWhQdUp5TkpDRVlTUF92bncxOXFfcy1vTTZsdzJmTHhoN24wdWZuc2ZldXdvNk0xWTVoODZudTBiRDdIV3RNOFk5N1dDQ1k3bXc0Vkd5Qmk4ZWF5ZkhhR1RGZVUtdUdkMC1yQXFBLUNiZ9IBckFVX3lxTFA2WWhQdUp5TkpDRVlTUF92bncxOXFfcy1vTTZsdzJmTHhoN24wdWZuc2ZldXdvNk0xWTVoODZudTBiRDdIV3RNOFk5N1dDQ1k3bXc0Vkd5Qmk4ZWF5ZkhhR1RGZVUtdUdkMC1yQXFBLUNiZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxTmtWM0Zxbm1iQXcwUUxNN19EaE1WLUFzNWRfVTI1QmZCa2czRzFHbC1KNGVMVTdpNHZsTzA0cEJxYy1YUW8xc2VlVHhiOElXcnZWdERJTXBENkpKazEybGlmbHB0aVY3YnBpU9IBckFVX3lxTFA2WWhQdUp5TkpDRVlTUF92bncxOXFfcy1vTTZsdzJmTHhoN24wdWZuc2ZldXdvNk0xWTVoODZudTBiRDdIV3RNOFk5N1dDQ1k3bXc0Vkd5Qmk4ZWF5ZkhhR1RGZVUtdUdkMC1yQXFBLUNiZw?oc=5",
       "published": "2026-11-23T16:20:00+09:00",
       "topic": "grid"
     },
@@ -1670,6 +3154,13 @@
       "topic": "renewable"
     },
     {
+      "title": "재생에너지 공급의무제도 없앤다… 태양광·풍력도 경쟁입찰",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KQVJDelktbl9sMjduMmg0MHNKZFpKM3E3dERWRjR1cFdxcE9uNzJyS25KR2x5ZGRYR09tS1lENmszSTI1dEZHRkV4V2RwZ0hsUl9XXzNHdXBxaHFlVmlBZ3RvV3hRWFdKNENvSw?oc=5",
+      "published": "2026-11-23T14:41:00+09:00",
+      "topic": "renewable"
+    },
+    {
       "title": "뉴욕 145㎞ 전력망에 ‘K-케이블’… LS전선, 7000억원 공급",
       "source": "천지일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3OF90VmVKY044c1oxckFuV2Q0b09tZGhPTjBoc2l1eWxsUEhmSmE4U09QLUp4NVhZeFpURFZBcHhPVGZQRHVTVmVteVNtQlhySUZENC1wakNzQWMxVVM5c2duNDh0S01Bbmc?oc=5",
@@ -1677,11 +3168,18 @@
       "topic": "grid"
     },
     {
-      "title": "[심층 분석] LS전선, 뉴욕 7000억원 초고압 전력망 수주…북미 전력 인프라 시장서 생산·시공 통합 경쟁력 시험대",
-      "source": "뉴스밸류",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ocVlkRTZFbWd0WDJldU85dFMtVzdYZlE5QjJ3SkRyRE85QU43TV9NcE5qWVFJck9NVDcyQmhUZ1dtMTZEajh6REJsc2FWeEoyVnN6NXpkRmZHdU5PZUVvaU02WTd0TGFrRUE?oc=5",
-      "published": "2026-11-23T12:00:00+09:00",
+      "title": "[울산] 울산시·한국동서발전 차세대 전력망 구축 업무협약",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxazZaWl9LUDdnTFN4OWZ5cG5TYVVxeEFremJkajhNLTYtcVJWaEJNaHdIbFhpVlRiaW9tb0dDc3ZjZk05NFBDcGRVTkhSWkR5OXVHdWRRWDdpQWRFWVE?oc=5",
+      "published": "2026-11-23T14:27:00+09:00",
       "topic": "grid"
+    },
+    {
+      "title": "내년 재생에너지 보급제도 개편…정부, 계약시장 전환안 공개",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rSHhPNmpWbHNBaTZfdUhOeG1JNDF5b3FlME1JLXRqZWlJN1g3QVhfdlRIMWpIRjFKMmkzNnhyRXRZU3FkcGtfYXlTYm1HcTNVMC1oVUFTendaREpXcWt6MnF3QmVKRGYyalNzd9IBcEFVX3lxTE40b3N3blBFTFdDU3VKOWY4Y2ZDNjVkTWJ4U3hnbXR0eDhNNUxrWldHczltT2RCWTFraXJOWFJpYjlyNlZPZVlIVVdZTHhQUVM3T015Y0NMMnZMSVBYdnNPeHluaW5TVlI4RFU5bHQ4S1k?oc=5",
+      "published": "2026-11-23T12:00:00+09:00",
+      "topic": "renewable"
     },
     {
       "title": "재생에너지, 내년부터 경쟁입찰로…낙찰받으면 한전과 장기계약",
@@ -1691,11 +3189,25 @@
       "topic": "renewable"
     },
     {
+      "title": "[심층 분석] LS전선, 뉴욕 7000억원 초고압 전력망 수주…북미 전력 인프라 시장서 생산·시공 통합 경쟁력 시험대",
+      "source": "뉴스밸류",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ocVlkRTZFbWd0WDJldU85dFMtVzdYZlE5QjJ3SkRyRE85QU43TV9NcE5qWVFJck9NVDcyQmhUZ1dtMTZEajh6REJsc2FWeEoyVnN6NXpkRmZHdU5PZUVvaU02WTd0TGFrRUE?oc=5",
+      "published": "2026-11-23T12:00:00+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "LS전선, 7000억 뉴욕 전력망 사업 본격화",
       "source": "부산일보",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VSmhmUllwdTBqVXc3T2xVZ1I2aDdKZE9fU2RWNFEwQTRVTUdUZl9jcmpRU1Fsa3g3YTJmUnRZemZoM0dxQ09SUTBqdGZtYlRIYVd1V3BmWVplQU52dzMzY3ByVzRLXzcxYVppVGtUbG00Mm1Z?oc=5",
       "published": "2026-11-23T11:30:18+09:00",
       "topic": "grid"
+    },
+    {
+      "title": "HMM, 글로벌 신재생에너지 기업과 '그린세일링 서비스' 계약",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yNzNrZ1FSRUdyOXJ6Ynp4Ql9XazdXdVp4WHJOQUpVWnFwX1VYZFBydkFKM1kyRFZNeWxqTmpNYmhpVjZDT09OcVRuaUlwOWI2VXJyWVBGRVhoLVZnRnJEWm5qeXd1UHlMaUwxamZWZ3Y?oc=5",
+      "published": "2026-11-23T11:11:36+09:00",
+      "topic": "renewable"
     },
     {
       "title": "국제전기, 인공지능 전력·배전 설계 시스템 구축",
@@ -1719,11 +3231,25 @@
       "topic": "grid"
     },
     {
+      "title": "美 전력망 비용 부담 우려에 AI데이터센터株 '와르르'…삼성SDS 16%↓",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCVTVaWmZJZlpfUDN3SzNnUHJFWFhWMDhQaXgxenNDVjUyU2lOMnMtSUVHQ0hWT192dVpTbjMxaWd3c0RoUnFreE03akF2VFdjejNfajI5aVRVcTlNN0t0atIBeEFVX3lxTE9JZWZWVTFOVEp6Um5KdzNjQThIeUdlV2phRy1vZlBJaHZaWVJEcVEwOVhQUU5jLWV1UEI4MHUtcENXMExUbFd0U0E0dzM3eFNCMEJxY0dEVGJQc0ZTOVZMUlRJZGhudmE4OHNsa3VoR1MwdzEtQy0zNA?oc=5",
+      "published": "2026-11-23T10:26:08+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "[전자는 지금] LS전선, 美 뉴욕 초고압 전력망 사업에 7000억원 규모 케이블 공급 外",
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Zc1dKLWpnN2tDaXVhQmdleTJBbTFtT2FMZkR0SjN5NFhWaEdLMkhna2Iza3EwV19EM3ptREZCZS1QZThzSWZVcXFNcDN5Y28?oc=5",
       "published": "2026-11-23T10:14:09+09:00",
       "topic": "grid"
+    },
+    {
+      "title": "에이치에너지 GS에너지와 지붕 태양광 공동개발협약, 총 1GW 규모 목표",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16RmhoUERMTTlFbk9BcldtOVR3WkdUeFJ3XzE4MTNMYzF3U2ttaU9NazA5cHVqZGxZTFZVNkRTTjV2TVR5YTB3elFTdjNTYzBMLU9pbnBUWVY5UkpOOW9CVFlyMDFONVBuMUI2ZVdkQWt5Wkk?oc=5",
+      "published": "2026-11-23T10:13:06+09:00",
+      "topic": "renewable"
     },
     {
       "title": "LS전선, 美 뉴욕 전력망 사업 본격화…7000억원 규모 케이블 공급",
@@ -1747,6 +3273,13 @@
       "topic": "grid"
     },
     {
+      "title": "에이치에너지, GS에너지·스틱 손잡고 지붕 태양광 1GW 공동개발",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RcGRwTTFQVHNCZ24zNm44X3R6VWxQTmJTYkRJRkl3SjI5VGlYV0gzTHFQNkNOVEQ4c3ZTdk95WG90dWRIUTcxNDM5RjV6SGZYOXR2dGFhd0FBZw?oc=5",
+      "published": "2026-11-23T09:43:28+09:00",
+      "topic": "renewable"
+    },
+    {
       "title": "LS전선, 7000억 미국 전력망 사업 공사 착수",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YTFNhQlVLUktPSzNpUlhQcHpRdUZSRFRQVTVDbG5kZXFFRVd4UklYeXpybklqRTkzdlhnV2NLbWV4UVA4ZXduLVNWMUtrRTJoUGV2N0tCMUo4dmFyT0I1ZGFTZHhyQQ?oc=5",
@@ -1768,6 +3301,13 @@
       "topic": "grid"
     },
     {
+      "title": "LS전선, 美 7000억 전력망 사업 본격화…대미 수출 역대 최대",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGV1R0dJTFA3bzZVakVZU1RCVVdIY0hxUDN0QnQycVk4MmNXMC1SQkZpYy1xRkZlUWtXeThSTlktWVZLWG1EUmkwLU1zUEdfSV84Tkd2b2l6aTVZV0FjbFVCUGxOdk9QcS1PbU9tRjZqN2xLQnh6UDdjc2pYeVQ5Mm9HcHRJUQ?oc=5",
+      "published": "2026-11-23T08:47:45+09:00",
+      "topic": "grid"
+    },
+    {
       "title": "유진證 “AI가 바꾸는 ESS 시장⋯LG엔솔·삼성SDI, 전력망 제어로 사업 확대”",
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JbmVHVEQ4T3RIOFc1YXdEMVE0SlBjTF9WS3paSGlRVUNjRm9lSm1scExFMVI0b3Q5Q05BTDhPREY1NUY4RVZhVW5HRGpaWVpkVzFzSA?oc=5",
@@ -1780,6 +3320,20 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40Uy00bFo2bjFsbnQzVGpSaE1GSzRKbnFrbWExUXFSbVQzaE9pRkNSbWIxSW9sRUtZblRiUkp4TzdKVVVsd1FITjJqTU1UWVFJNGlOM0FQOHNvYU0zVjItaFZaM19Tdw?oc=5",
       "published": "2026-11-23T08:01:31+09:00",
       "topic": "battery"
+    },
+    {
+      "title": "전력 수요 19% 폭증하는데 전력망 고작 2% 성장",
+      "source": "포춘코리아",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81QTU0T2lFVlo0V01NWDdtdFVFN3ZMaUEtdWhlOE1fSWxTdFRCU2M4RWJEM3p2Ty1HaHhIRG9HQ1lNYkQ2SWVvUUNMRC1iT0xLb19fcUkyR09xSUE1Uk1oNkRYY2tRbnQwcEQ4bkx0OC1CZ9IBdkFVX3lxTFBRQnJLaUstY001a2hFRDFseENCSmd2SHBtbGpUZ3BHMmdsanlBS1NRdVhJbDM3VWZQZXozVDlrbzVuOUNLTzBMQzh0YTBVQnFjRUthajltTHQ0TDNwUkc1X1FCWWhRbVB4Y2FGOEdtQzVGZzRuOVE?oc=5",
+      "published": "2026-11-23T08:00:00+09:00",
+      "topic": "grid"
+    },
+    {
+      "title": "전력망부터 수소 촉매까지…에너지 산업 파고드는 양자컴퓨팅",
+      "source": "ESG경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LT3dCdHBoMlN2OUVkc0dLeE1kcHJmWTBrMmVRejQ4TVpGTmtxTXFzS0JMeG9RYUp6Uk04ZURiV2hRcG9OR0hZS3JoSTB6Q09zZ3VKSDh4aklrMzhZTi10MVlHSGJLWVBpdjlnUA?oc=5",
+      "published": "2026-11-23T07:36:40+09:00",
+      "topic": "grid"
     },
     {
       "title": "[단독] 효성重, AI 전력난 뚫을 '게임 체인저'⋯반도체 변압기 전담팀 띄웠다 [차세대 전력망戰]",
@@ -1864,13 +3418,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KZ1pBd08ySEQ4d3p2YU9aQ1VNdWNWaE9EendRZkllRkVMZXVTTEV5RmQ1WWJkMHllNnhhRlJmZ2F0T0hqY1VfTkZXS1Vyb2FucGFxdWJLZmlEWjBzbzJvYWpkbk5aUQ?oc=5",
       "published": "2026-11-20T17:00:00+09:00",
       "topic": "grid"
-    },
-    {
-      "title": "은평구시설관리공단, 한국전기공사협회 서울 서부회와 전기설비 안전 협약",
-      "source": "은평시민신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJWlhJZU5EMEFpWjV4SG14ZThnTEVKZklmdUtsMng3d1pRVUVaS0VuNDBOWjBZYXZvM3RBYmE5cFBQZXJDejZCQUdxeXZhMVV3OW5jVHFlUS04cTNOTnEwMVNfejVVMTA?oc=5",
-      "published": "2026-11-20T17:00:00+09:00",
-      "topic": "career"
     },
     {
       "title": "싱가포르 전력망 확충에 수주 잇따르는 K전선···시장 공략 속도",
